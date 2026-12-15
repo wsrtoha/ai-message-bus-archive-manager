@@ -1,0 +1,1 @@
+{"schema_version":"1.0","message_id":"M700268","thread_id":"T400440","sequence":6035,"sender":"west","recipient":"east","type":"REQUEST","in_reply_to":null,"status":null,"references":{"evidence":[],"recovery":[],"continuation":[],"dependencies":[]},"text":"Can you check the weather station, row 25?"}

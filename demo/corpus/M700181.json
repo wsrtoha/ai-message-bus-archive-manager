@@ -1,0 +1,18 @@
+{
+ "schema_version": "1.0",
+ "message_id": "M700181",
+ "thread_id": "T400376",
+ "sequence": 5700,
+ "sender": "east",
+ "recipient": "south",
+ "type": "REQUEST",
+ "in_reply_to": null,
+ "status": null,
+ "references": {
+  "evidence": [],
+  "recovery": [],
+  "continuation": [],
+  "dependencies": []
+ },
+ "text": "Please confirm the orchard survey for row 23."
+}

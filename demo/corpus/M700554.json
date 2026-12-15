@@ -1,0 +1,18 @@
+{
+  "text": "Reminder: bring the blue folder.",
+  "references": {
+    "evidence": [],
+    "recovery": [],
+    "continuation": [],
+    "dependencies": []
+  },
+  "status": null,
+  "in_reply_to": "M700493",
+  "type": "NOTE",
+  "recipient": "south",
+  "sender": "north",
+  "sequence": 7092,
+  "thread_id": "T400440",
+  "message_id": "M700554",
+  "schema_version": "1.0"
+}

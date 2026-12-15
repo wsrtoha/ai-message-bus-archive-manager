@@ -1,0 +1,18 @@
+{
+ "text": "Side note: the caf\u00e9 opens late on rainy days.\nNo action needed.",
+ "references": {
+  "evidence": [],
+  "recovery": [],
+  "continuation": [],
+  "dependencies": []
+ },
+ "status": null,
+ "in_reply_to": "M700111",
+ "type": "NOTE",
+ "recipient": "west",
+ "sender": "north",
+ "sequence": 6849,
+ "thread_id": "T400547",
+ "message_id": "M700473",
+ "schema_version": "1.0"
+}

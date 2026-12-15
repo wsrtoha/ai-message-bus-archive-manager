@@ -1,0 +1,1 @@
+{"schema_version": "1.0", "message_id": "M701351", "thread_id": "T400462", "sequence": 10255, "sender": "west", "recipient": "north", "type": "REQUEST", "in_reply_to": "M701343", "status": null, "references": {"evidence": [], "recovery": [], "continuation": [], "dependencies": []}, "text": "Can you check the tide table, row 28?"}

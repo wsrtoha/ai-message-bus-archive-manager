@@ -1,0 +1,1 @@
+{"schema_version": "1.0", "message_id": "M701192", "thread_id": "T400344", "sequence": 9556, "sender": "east", "recipient": "south", "type": "CLOSE", "in_reply_to": "M701187", "status": null, "references": {"evidence": [], "recovery": [], "continuation": [], "dependencies": []}, "text": "Closing this thread."}

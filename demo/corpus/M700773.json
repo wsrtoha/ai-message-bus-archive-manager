@@ -1,0 +1,18 @@
+{
+ "schema_version": "1.0",
+ "message_id": "M700773",
+ "thread_id": "T400592",
+ "sequence": 8027,
+ "sender": "east",
+ "recipient": "north",
+ "type": "RESPONSE",
+ "in_reply_to": "M700029",
+ "status": "COMPLETED",
+ "references": {
+  "evidence": [],
+  "recovery": [],
+  "continuation": [],
+  "dependencies": []
+ },
+ "text": "Confirmed: the orchard survey, row 35, matches the second pass."
+}

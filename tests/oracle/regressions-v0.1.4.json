@@ -1,0 +1,301 @@
+{
+ "oracle": "regressions",
+ "source": "independent re-review of v0.1.3 (F-14, F-15)",
+ "note": "Appended after v0.1.3; earlier oracle files unchanged. Frozen before any v0.1.4 code change.",
+ "exit_codes": {
+  "0": "complete scan, nothing new",
+  "1": "findings",
+  "2": "configuration or root refused",
+  "3": "scan incomplete"
+ },
+ "diagnostic_contract": "No output of any command may contain a configured private term, a configured pattern, or a path that matches one. No command may block: every case completes well inside its timeout.",
+ "cases": [
+  {
+   "id": "R301",
+   "finding": "F-14",
+   "setup": "fifo_in_root",
+   "expected_exit": 3,
+   "note": "a named pipe inside the tree is an unsupported entry, refused before any read"
+  },
+  {
+   "id": "R302",
+   "finding": "F-14",
+   "setup": "fifo_in_subdir",
+   "expected_exit": 3,
+   "note": "a named pipe nested below the root is refused the same way"
+  },
+  {
+   "id": "R303",
+   "finding": "F-14",
+   "setup": "fifo_as_denylist",
+   "expected_exit": 2,
+   "note": "a configured denylist that is not a regular file is a configuration error"
+  },
+  {
+   "id": "R304",
+   "finding": "F-14",
+   "setup": "fifo_as_patterns",
+   "expected_exit": 2,
+   "note": "a configured pattern file that is not a regular file is a configuration error"
+  },
+  {
+   "id": "R305",
+   "finding": "F-14",
+   "setup": "fifo_as_reviewed",
+   "expected_exit": 2,
+   "note": "a reviewed-findings file that is not a regular file is refused, never treated as absent"
+  },
+  {
+   "id": "R306",
+   "finding": "F-14",
+   "setup": "symlink_to_fifo_in_root",
+   "expected_exit": 0,
+   "note": "a symlink is scanned by name only, so a symlink to a pipe is never opened"
+  },
+  {
+   "id": "R307",
+   "finding": "F-14",
+   "setup": "symlink_to_regular_in_root",
+   "expected_exit": 0,
+   "note": "the documented symlink behaviour is unchanged: name only, no read"
+  },
+  {
+   "id": "R308",
+   "finding": "F-14",
+   "setup": "dir_as_denylist",
+   "expected_exit": 2,
+   "note": "a directory given as a configured file is a configuration error"
+  },
+  {
+   "id": "R309",
+   "finding": "F-14",
+   "setup": "dir_as_patterns",
+   "expected_exit": 2,
+   "note": "a directory given as a configured file is a configuration error"
+  },
+  {
+   "id": "R310",
+   "finding": "F-14",
+   "setup": "symlink_denylist_to_fifo",
+   "expected_exit": 2,
+   "note": "a symlinked configured file is judged by its target type"
+  },
+  {
+   "id": "R311",
+   "finding": "F-14",
+   "setup": "git_tracked_fifo",
+   "expected_exit": 3,
+   "note": "a tracked path replaced by a pipe is refused, not silently name-scanned"
+  },
+  {
+   "id": "R312",
+   "finding": "F-14",
+   "setup": "git_tracked_symlink",
+   "expected_exit": 0,
+   "note": "a tracked symlink keeps the documented name-only behaviour"
+  },
+  {
+   "id": "R313",
+   "finding": "F-14",
+   "setup": "fifo_plus_hit_elsewhere",
+   "expected_exit": 3,
+   "note": "an unsupported entry wins over findings: no verdict from an incomplete scan"
+  },
+  {
+   "id": "R314",
+   "finding": "F-14",
+   "setup": "oversize_denylist",
+   "expected_exit": 2,
+   "note": "a configured file past the size bound is refused instead of read whole"
+  },
+  {
+   "id": "R315",
+   "finding": "F-15",
+   "setup": "reviewed_top_level_object",
+   "expected_exit": 2,
+   "note": "an object at the top level is refused, never read as an empty review"
+  },
+  {
+   "id": "R316",
+   "finding": "F-15",
+   "setup": "reviewed_top_level_null",
+   "expected_exit": 2,
+   "note": "null at the top level is a configuration error, not a traceback"
+  },
+  {
+   "id": "R317",
+   "finding": "F-15",
+   "setup": "reviewed_top_level_number",
+   "expected_exit": 2,
+   "note": "a number at the top level is a configuration error, not a traceback"
+  },
+  {
+   "id": "R318",
+   "finding": "F-15",
+   "setup": "reviewed_top_level_string",
+   "expected_exit": 2,
+   "note": "a string at the top level is a configuration error"
+  },
+  {
+   "id": "R319",
+   "finding": "F-15",
+   "setup": "reviewed_entry_not_object",
+   "expected_exit": 2,
+   "note": "an entry that is not an object is refused"
+  },
+  {
+   "id": "R320",
+   "finding": "F-15",
+   "setup": "reviewed_line_list",
+   "expected_exit": 2,
+   "note": "a non-integer line is refused before it reaches a set or a format"
+  },
+  {
+   "id": "R321",
+   "finding": "F-15",
+   "setup": "reviewed_line_string",
+   "expected_exit": 2,
+   "note": "a numeric string is not an integer and is refused"
+  },
+  {
+   "id": "R322",
+   "finding": "F-15",
+   "setup": "reviewed_line_bool",
+   "expected_exit": 2,
+   "note": "a boolean is not an acceptable line number"
+  },
+  {
+   "id": "R323",
+   "finding": "F-15",
+   "setup": "reviewed_line_negative",
+   "expected_exit": 2,
+   "note": "a negative line number is refused"
+  },
+  {
+   "id": "R324",
+   "finding": "F-15",
+   "setup": "reviewed_line_float",
+   "expected_exit": 2,
+   "note": "a float line number is refused"
+  },
+  {
+   "id": "R325",
+   "finding": "F-15",
+   "setup": "reviewed_rule_unknown",
+   "expected_exit": 2,
+   "note": "an unknown rule id is refused"
+  },
+  {
+   "id": "R326",
+   "finding": "F-15",
+   "setup": "reviewed_rule_not_string",
+   "expected_exit": 2,
+   "note": "a non-string rule is refused"
+  },
+  {
+   "id": "R327",
+   "finding": "F-15",
+   "setup": "reviewed_path_not_string",
+   "expected_exit": 2,
+   "note": "a non-string path is refused"
+  },
+  {
+   "id": "R328",
+   "finding": "F-15",
+   "setup": "reviewed_path_absolute",
+   "expected_exit": 2,
+   "note": "an absolute path in a reviewed entry is refused"
+  },
+  {
+   "id": "R329",
+   "finding": "F-15",
+   "setup": "reviewed_path_parent_escape",
+   "expected_exit": 2,
+   "note": "a path that climbs out of the tree is refused"
+  },
+  {
+   "id": "R330",
+   "finding": "F-15",
+   "setup": "reviewed_digest_not_hex",
+   "expected_exit": 2,
+   "note": "a digest that is not 64 lowercase hex characters is refused"
+  },
+  {
+   "id": "R331",
+   "finding": "F-15",
+   "setup": "reviewed_digest_uppercase",
+   "expected_exit": 2,
+   "note": "an uppercase digest is refused, so comparisons stay exact"
+  },
+  {
+   "id": "R332",
+   "finding": "F-15",
+   "setup": "reviewed_reason_unknown",
+   "expected_exit": 2,
+   "note": "an unknown reason is refused"
+  },
+  {
+   "id": "R333",
+   "finding": "F-15",
+   "setup": "reviewed_missing_field",
+   "expected_exit": 2,
+   "note": "a missing field is refused"
+  },
+  {
+   "id": "R334",
+   "finding": "F-15",
+   "setup": "reviewed_extra_field",
+   "expected_exit": 2,
+   "note": "an unknown extra field is refused"
+  },
+  {
+   "id": "R335",
+   "finding": "F-15",
+   "setup": "reviewed_duplicate_entry",
+   "expected_exit": 2,
+   "note": "the same reviewed entry twice is refused"
+  },
+  {
+   "id": "R336",
+   "finding": "F-15",
+   "setup": "reviewed_private_rule",
+   "expected_exit": 2,
+   "note": "a reviewed entry for a private rule stays refused"
+  },
+  {
+   "id": "R337",
+   "finding": "F-15",
+   "setup": "reviewed_not_json",
+   "expected_exit": 2,
+   "note": "a file that is not JSON is refused"
+  },
+  {
+   "id": "R338",
+   "finding": "F-15",
+   "setup": "reviewed_empty_list",
+   "expected_exit": 0,
+   "note": "an empty list is valid and accepts nothing"
+  },
+  {
+   "id": "R339",
+   "finding": "F-15",
+   "setup": "reviewed_valid_pinned_entry",
+   "expected_exit": 0,
+   "note": "a valid entry that matches an actual finding is accepted"
+  },
+  {
+   "id": "R340",
+   "finding": "F-15",
+   "setup": "reviewed_valid_entry_stale",
+   "expected_exit": 1,
+   "note": "a valid entry that matches nothing is reported as stale"
+  },
+  {
+   "id": "R341",
+   "finding": "F-15",
+   "setup": "reviewed_absent",
+   "expected_exit": 0,
+   "note": "no reviewed file at all stays valid"
+  }
+ ]
+}

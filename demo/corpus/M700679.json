@@ -1,0 +1,18 @@
+{
+ "schema_version": "1.0",
+ "message_id": "M700679",
+ "thread_id": "T400343",
+ "sequence": 7610,
+ "sender": "east",
+ "recipient": "west",
+ "type": "RESPONSE",
+ "in_reply_to": "M700158",
+ "status": "COMPLETED",
+ "references": {
+  "evidence": [],
+  "recovery": [],
+  "continuation": [],
+  "dependencies": []
+ },
+ "text": "Confirmed: the pottery kiln rota, row 27, matches the second pass."
+}

@@ -1,0 +1,18 @@
+{
+  "text": "Confirmed: the ferry timetable, row 4, matches the second pass.",
+  "references": {
+    "evidence": [],
+    "recovery": [],
+    "continuation": [],
+    "dependencies": []
+  },
+  "status": "COMPLETED",
+  "in_reply_to": "M700199",
+  "type": "RESPONSE",
+  "recipient": "south",
+  "sender": "west",
+  "sequence": 8437,
+  "thread_id": "T400388",
+  "message_id": "M700883",
+  "schema_version": "1.0"
+}

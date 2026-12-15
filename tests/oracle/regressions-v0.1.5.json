@@ -1,0 +1,133 @@
+{
+ "oracle": "regressions",
+ "source": "independent re-review of v0.1.4 (F-16) plus an author sweep of every field of the same class",
+ "note": "Appended after v0.1.4; earlier oracle files unchanged. Frozen before any v0.1.5 code change.",
+ "exit_codes": {
+  "0": "complete scan, nothing new",
+  "1": "findings",
+  "2": "configuration or root refused",
+  "3": "scan incomplete"
+ },
+ "diagnostic_contract": "No command may print a traceback, a configured private term, a configured pattern, a path that matches one, or any value taken from the reviewed-findings file.",
+ "cases": [
+  {
+   "id": "R401",
+   "finding": "F-16",
+   "setup": "reason_list",
+   "expected_exit": 2,
+   "note": "an unhashable reason is refused by type before any membership test"
+  },
+  {
+   "id": "R402",
+   "finding": "F-16",
+   "setup": "reason_dict",
+   "expected_exit": 2,
+   "note": "the same holds for a mapping"
+  },
+  {
+   "id": "R403",
+   "finding": "F-16",
+   "setup": "reason_null",
+   "expected_exit": 2,
+   "note": "null is refused as a type, not by falling through to the membership test"
+  },
+  {
+   "id": "R404",
+   "finding": "F-16",
+   "setup": "reason_number",
+   "expected_exit": 2,
+   "note": "a number is refused as a type"
+  },
+  {
+   "id": "R405",
+   "finding": "F-16",
+   "setup": "reason_bool",
+   "expected_exit": 2,
+   "note": "a boolean is refused as a type"
+  },
+  {
+   "id": "R406",
+   "finding": "F-16",
+   "setup": "reason_unknown_string",
+   "expected_exit": 2,
+   "note": "a string of the right type but an unknown value stays refused"
+  },
+  {
+   "id": "R407",
+   "finding": "F-16",
+   "setup": "reason_wrong_case",
+   "expected_exit": 2,
+   "note": "the reason is compared exactly, so a lowercase spelling is refused"
+  },
+  {
+   "id": "R408",
+   "finding": "F-16",
+   "setup": "reason_valid_stale",
+   "expected_exit": 1,
+   "note": "a valid reason with a digest that matches nothing is reported as stale, not refused"
+  },
+  {
+   "id": "R409",
+   "finding": "F-16",
+   "setup": "reason_valid_accepted",
+   "expected_exit": 0,
+   "note": "a valid entry that matches a real finding is accepted"
+  },
+  {
+   "id": "R410",
+   "finding": "F-16",
+   "setup": "reviewed_empty_baseline",
+   "expected_exit": 1,
+   "note": "an empty baseline accepts nothing, so a real finding is new"
+  },
+  {
+   "id": "R411",
+   "finding": "F-16-sweep",
+   "setup": "rule_list",
+   "expected_exit": 2,
+   "note": "every field is type-checked, so an unhashable rule cannot reach a membership test"
+  },
+  {
+   "id": "R412",
+   "finding": "F-16-sweep",
+   "setup": "rule_dict",
+   "expected_exit": 2,
+   "note": "the same for a mapping rule"
+  },
+  {
+   "id": "R413",
+   "finding": "F-16-sweep",
+   "setup": "path_list",
+   "expected_exit": 2,
+   "note": "an unhashable path is refused by type"
+  },
+  {
+   "id": "R414",
+   "finding": "F-16-sweep",
+   "setup": "path_dict",
+   "expected_exit": 2,
+   "note": "the same for a mapping path"
+  },
+  {
+   "id": "R415",
+   "finding": "F-16-sweep",
+   "setup": "line_dict",
+   "expected_exit": 2,
+   "note": "a mapping line number is refused by type"
+  },
+  {
+   "id": "R416",
+   "finding": "F-16-sweep",
+   "setup": "digest_list",
+   "expected_exit": 2,
+   "note": "an unhashable digest is refused by type"
+  },
+  {
+   "id": "R417",
+   "finding": "F-16-sweep",
+   "setup": "digest_dict",
+   "expected_exit": 2,
+   "note": "the same for a mapping digest"
+  }
+ ]
+}

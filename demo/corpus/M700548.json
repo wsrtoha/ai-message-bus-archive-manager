@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "message_id": "M700548",
+  "thread_id": "T400939",
+  "sequence": 7074,
+  "sender": "north",
+  "recipient": "west",
+  "type": "REQUEST",
+  "in_reply_to": null,
+  "status": null,
+  "references": {
+    "evidence": [],
+    "recovery": [],
+    "continuation": [],
+    "dependencies": []
+  },
+  "text": "Please confirm the greenhouse schedule for row 4."
+}

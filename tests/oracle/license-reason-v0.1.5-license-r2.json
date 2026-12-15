@@ -1,0 +1,30 @@
+{
+ "oracle": "license-reason-controls",
+ "source": "owner-authorized narrow scanner correction (OWNER-REPO09-0002) with the control set required by the second AI provider's review",
+ "note": "New file. Earlier oracle files stay unchanged. Frozen before any v0.1.5-license-r2 code change.",
+ "exit_codes": {"0": "complete scan, nothing new", "1": "findings", "2": "configuration or root refused", "3": "scan incomplete"},
+ "diagnostic_contract": "No command may print a traceback, a configured private term, a configured pattern, a path that matches one, or any value taken from the reviewed-findings file.",
+ "scope_contract": "The LICENSE_CANONICAL_URL reason is valid only for rule P-1 at path LICENSE. It is not a path exemption: the finding is still produced by P-1 and still has to be matched by exact line number and line digest.",
+ "cases": [
+  {"id": "L501", "setup": "accepted_pair", "expected_exit": 0,
+   "note": "two pinned entries for the canonical address in LICENSE are accepted, nothing is new"},
+  {"id": "L502", "setup": "other_path", "expected_exit": 2, "expected_text": "is not allowed for that rule and path",
+   "note": "the same reason at another path is refused, so the reason cannot become a general exemption"},
+  {"id": "L503", "setup": "unrelated_rule", "expected_exit": 2, "expected_text": "is not allowed for that rule and path",
+   "note": "the same reason with another rule is refused"},
+  {"id": "L504", "setup": "other_line", "expected_exit": 1,
+   "note": "an entry pinned to a line that holds no finding is stale and the real finding stays new"},
+  {"id": "L505", "setup": "changed_line", "expected_exit": 1,
+   "note": "if the licence line changes, the digest no longer matches, the entry is stale and the finding is new again"},
+  {"id": "L506", "setup": "absent_path", "expected_exit": 1,
+   "note": "an entry for a path that is not in the tree is stale"},
+  {"id": "L507", "setup": "reason_wrong_case", "expected_exit": 2, "expected_text": "an unknown reason",
+   "note": "the reason is compared exactly; a lower-case spelling is unknown"},
+  {"id": "L508", "setup": "reason_unhashable", "expected_exit": 2, "expected_text": "an unknown reason",
+   "note": "F-16 stays closed: an unhashable reason is refused by type before any membership test"},
+  {"id": "L509", "setup": "private_rule", "expected_exit": 2, "expected_text": "an entry for a private rule",
+   "note": "a private rule may never be reviewed away, whatever the reason says"},
+  {"id": "L510", "setup": "old_reason", "expected_exit": 0,
+   "note": "the pre-existing reason keeps working for its own case, unchanged"}
+ ]
+}

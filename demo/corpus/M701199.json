@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "message_id": "M701199",
+  "thread_id": "T400415",
+  "sequence": 9589,
+  "sender": "west",
+  "recipient": "east",
+  "type": "RESPONSE",
+  "in_reply_to": "M701147",
+  "status": "COMPLETED",
+  "references": {
+    "evidence": [],
+    "recovery": [],
+    "continuation": [],
+    "dependencies": []
+  },
+  "text": "Confirmed: the bicycle repair queue, row 32, matches the second pass."
+}

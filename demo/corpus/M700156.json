@@ -1,0 +1,18 @@
+{
+  "text": "Can you check the bakery inventory, row 42?",
+  "references": {
+    "evidence": [],
+    "recovery": [],
+    "continuation": [],
+    "dependencies": []
+  },
+  "status": null,
+  "in_reply_to": null,
+  "type": "REQUEST",
+  "recipient": "west",
+  "sender": "south",
+  "sequence": 5600,
+  "thread_id": "T400599",
+  "message_id": "M700156",
+  "schema_version": "1.0"
+}

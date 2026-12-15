@@ -1,0 +1,18 @@
+{
+  "text": "Confirmed: the beehive census, row 11, matches the second pass.",
+  "references": {
+    "evidence": [],
+    "recovery": [],
+    "continuation": [],
+    "dependencies": []
+  },
+  "status": "COMPLETED",
+  "in_reply_to": "M700046",
+  "type": "RESPONSE",
+  "recipient": "east",
+  "sender": "south",
+  "sequence": 5404,
+  "thread_id": "T400547",
+  "message_id": "M700111",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,18 @@
+{
+ "schema_version": "1.0",
+ "message_id": "M701356",
+ "thread_id": "T400462",
+ "sequence": 10274,
+ "sender": "north",
+ "recipient": "west",
+ "type": "RESPONSE",
+ "in_reply_to": "M701351",
+ "status": "COMPLETED",
+ "references": {
+  "evidence": [],
+  "recovery": [],
+  "continuation": [],
+  "dependencies": []
+ },
+ "text": "Confirmed: the tide table, row 33, matches the second pass."
+}

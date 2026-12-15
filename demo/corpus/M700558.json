@@ -1,0 +1,18 @@
+{
+ "text": "Confirmed: the greenhouse schedule, row 7, matches the second pass.",
+ "references": {
+  "evidence": [],
+  "recovery": [],
+  "continuation": [],
+  "dependencies": []
+ },
+ "status": "COMPLETED",
+ "in_reply_to": "M700548",
+ "type": "RESPONSE",
+ "recipient": "north",
+ "sender": "west",
+ "sequence": 7148,
+ "thread_id": "T400939",
+ "message_id": "M700558",
+ "schema_version": "1.0"
+}

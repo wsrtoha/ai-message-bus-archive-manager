@@ -1,0 +1,1 @@
+{"schema_version": "1.0", "message_id": "M700064", "thread_id": "T400512", "sequence": 5195, "sender": "north", "recipient": "west", "type": "REQUEST", "in_reply_to": null, "status": null, "references": {"evidence": [], "recovery": [], "continuation": [], "dependencies": []}, "text": "Can you check the greenhouse schedule, row 8?"}

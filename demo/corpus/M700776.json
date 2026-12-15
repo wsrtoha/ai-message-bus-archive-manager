@@ -1,0 +1,1 @@
+{"text": "Received, thank you.", "references": {"evidence": [], "recovery": [], "continuation": [], "dependencies": []}, "status": "RECEIVED", "in_reply_to": "M700679", "type": "ACK", "recipient": "east", "sender": "west", "sequence": 8032, "thread_id": "T400343", "message_id": "M700776", "schema_version": "1.0"}

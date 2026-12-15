@@ -1,0 +1,18 @@
+{
+ "schema_version": "1.0",
+ "message_id": "M700374",
+ "thread_id": "T400344",
+ "sequence": 6492,
+ "sender": "east",
+ "recipient": "south",
+ "type": "REQUEST",
+ "in_reply_to": "M700369",
+ "status": null,
+ "references": {
+  "evidence": [],
+  "recovery": [],
+  "continuation": [],
+  "dependencies": []
+ },
+ "text": "Can you check the lighthouse log, row 8?"
+}

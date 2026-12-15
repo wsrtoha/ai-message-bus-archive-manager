@@ -1,0 +1,18 @@
+{
+ "text": "Please confirm the bicycle repair queue for row 39.",
+ "references": {
+  "evidence": [],
+  "recovery": [],
+  "continuation": [],
+  "dependencies": []
+ },
+ "status": null,
+ "in_reply_to": null,
+ "type": "REQUEST",
+ "recipient": "west",
+ "sender": "east",
+ "sequence": 5777,
+ "thread_id": "T400406",
+ "message_id": "M700198",
+ "schema_version": "1.0"
+}

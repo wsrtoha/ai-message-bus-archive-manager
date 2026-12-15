@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "message_id": "M700787",
+  "thread_id": "T400826",
+  "sequence": 8091,
+  "sender": "south",
+  "recipient": "east",
+  "type": "RESPONSE",
+  "in_reply_to": "M700586",
+  "status": "ERROR",
+  "references": {
+    "evidence": [],
+    "recovery": [],
+    "continuation": [],
+    "dependencies": []
+  },
+  "text": "Row 21 of the lighthouse log could not be read today."
+}

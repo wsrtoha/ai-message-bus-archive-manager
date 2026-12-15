@@ -1,0 +1,18 @@
+{
+ "schema_version": "1.0",
+ "message_id": "M700731",
+ "thread_id": "T400586",
+ "sequence": 7802,
+ "sender": "west",
+ "recipient": "east",
+ "type": "REQUEST",
+ "in_reply_to": "M700519",
+ "status": null,
+ "references": {
+  "evidence": [],
+  "recovery": [],
+  "continuation": [],
+  "dependencies": []
+ },
+ "text": "Please confirm the lighthouse log for row 4."
+}

@@ -1,0 +1,3918 @@
+{
+ "cases": [
+  {
+   "covers": [
+    "A01"
+   ],
+   "expected": {
+    "eligible": [
+     "T000001"
+    ],
+    "retained": []
+   },
+   "id": "C01",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A01"
+   ],
+   "expected": {
+    "eligible": [
+     "T000001"
+    ],
+    "retained": []
+   },
+   "id": "C02",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "REQUEST",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000004",
+     "COMPLETED"
+    ],
+    [
+     "M000006",
+     "T000001",
+     6,
+     "ACK",
+     "north",
+     "south",
+     "M000005",
+     "RECEIVED"
+    ],
+    [
+     "M000007",
+     "T000001",
+     7,
+     "CLOSE",
+     "north",
+     "south",
+     "M000006",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A02"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": []
+   },
+   "id": "C03",
+   "messages": []
+  },
+  {
+   "covers": [
+    "A01",
+    "R-9 gaps"
+   ],
+   "expected": {
+    "eligible": [
+     "T000001"
+    ],
+    "retained": []
+   },
+   "id": "C04",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1000,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2000000,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     2000001,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     2147483647,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A03"
+   ],
+   "expected": {
+    "eligible": [
+     "T000002"
+    ],
+    "retained": [
+     {
+      "reasons": [
+       "MISSING_RESPONSE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C05",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000002",
+     100,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000003",
+     "T000002",
+     101,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000002",
+     "COMPLETED"
+    ],
+    [
+     "M000004",
+     "T000002",
+     102,
+     "ACK",
+     "north",
+     "south",
+     "M000003",
+     "RECEIVED"
+    ],
+    [
+     "M000005",
+     "T000002",
+     103,
+     "CLOSE",
+     "north",
+     "south",
+     "M000004",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A04"
+   ],
+   "expected": {
+    "eligible": [
+     "T000001"
+    ],
+    "retained": [
+     {
+      "reasons": [
+       "MISSING_RESPONSE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000002"
+     }
+    ]
+   },
+   "id": "C06",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     900,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     901,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     902,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     903,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000005",
+     "T000002",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A05",
+    "MISSING_ACK",
+    "invalid CLOSE"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "MISSING_ACK",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C07",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "CLOSE",
+     "north",
+     "south",
+     "M000002",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A05",
+    "MISSING_ACK isolated"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "MISSING_ACK",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C08",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A05",
+    "HOLD with ACK and CLOSE"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "INCOMPLETE_RESPONSE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C09",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "HOLD"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A05",
+    "I-1 one HOLD child"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INCOMPLETE_RESPONSE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C10",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "HOLD"
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A05",
+    "ERROR"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INCOMPLETE_RESPONSE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C11",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "ERROR"
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A05",
+    "I-1 one REJECTED ACK",
+    "REJECTED without other intrinsic violation"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "REJECTED_ACK",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C12",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "REJECTED"
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A05",
+    "REJECTED with CLOSE"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "REJECTED_ACK",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C13",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "REJECTED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A06",
+    "I-1 two RESPONSE children, one HOLD"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "DUPLICATE_RESPONSE",
+       "MISSING_ACK",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C14",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "HOLD"
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A06",
+    "I-1 two ACK children, one REJECTED"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "DUPLICATE_ACK",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C15",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "REJECTED"
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A06",
+    "DUPLICATE_ACK with CLOSE"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "DUPLICATE_ACK",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C16",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "REJECTED"
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "CLOSE",
+     "north",
+     "south",
+     "M000004",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A06",
+    "DUPLICATE_RESPONSE both acknowledged"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "DUPLICATE_RESPONSE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C17",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "ACK",
+     "north",
+     "south",
+     "M000004",
+     "RECEIVED"
+    ],
+    [
+     "M000006",
+     "T000001",
+     6,
+     "CLOSE",
+     "north",
+     "south",
+     "M000005",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A06",
+    "DUPLICATE_ACK isolated"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "DUPLICATE_ACK",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C18",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A06",
+    "invalid RESPONSE actor"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C19",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "east",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "east",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A06",
+    "sender equals recipient on REQUEST"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "MISSING_RESPONSE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C20",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "north",
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A06",
+    "sender equals recipient on NOTE"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C21",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "NOTE",
+     "east",
+     "east",
+     null,
+     null
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A06",
+    "B-3.2 later REQUEST with a different pair"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C22",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "REQUEST",
+     "east",
+     "west",
+     null,
+     null
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "RESPONSE",
+     "west",
+     "east",
+     "M000004",
+     "COMPLETED"
+    ],
+    [
+     "M000006",
+     "T000001",
+     6,
+     "ACK",
+     "east",
+     "west",
+     "M000005",
+     "RECEIVED"
+    ],
+    [
+     "M000007",
+     "T000001",
+     7,
+     "CLOSE",
+     "north",
+     "south",
+     "M000006",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "B-3.1 concurrent REQUESTs"
+   ],
+   "expected": {
+    "eligible": [
+     "T000001"
+    ],
+    "retained": []
+   },
+   "id": "C23",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000002",
+     "COMPLETED"
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "ACK",
+     "north",
+     "south",
+     "M000003",
+     "RECEIVED"
+    ],
+    [
+     "M000006",
+     "T000001",
+     6,
+     "ACK",
+     "north",
+     "south",
+     "M000004",
+     "RECEIVED"
+    ],
+    [
+     "M000007",
+     "T000001",
+     7,
+     "CLOSE",
+     "north",
+     "south",
+     "M000006",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "CLOSE parent not the latest ACK"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C24",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000002",
+     "COMPLETED"
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "ACK",
+     "north",
+     "south",
+     "M000003",
+     "RECEIVED"
+    ],
+    [
+     "M000006",
+     "T000001",
+     6,
+     "ACK",
+     "north",
+     "south",
+     "M000004",
+     "RECEIVED"
+    ],
+    [
+     "M000007",
+     "T000001",
+     7,
+     "CLOSE",
+     "north",
+     "south",
+     "M000005",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A07",
+    "reopen without fresh closure"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C25",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "REOPEN",
+     "north",
+     "south",
+     "M000004",
+     null
+    ],
+    [
+     "M000006",
+     "T000001",
+     6,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A07",
+    "reopen left open"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C26",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "REOPEN",
+     "north",
+     "south",
+     "M000004",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A07",
+    "valid reclose"
+   ],
+   "expected": {
+    "eligible": [
+     "T000001"
+    ],
+    "retained": []
+   },
+   "id": "C27",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "REOPEN",
+     "north",
+     "south",
+     "M000004",
+     null
+    ],
+    [
+     "M000006",
+     "T000001",
+     6,
+     "REQUEST",
+     "north",
+     "south",
+     "M000005",
+     null
+    ],
+    [
+     "M000007",
+     "T000001",
+     7,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000006",
+     "COMPLETED"
+    ],
+    [
+     "M000008",
+     "T000001",
+     8,
+     "ACK",
+     "north",
+     "south",
+     "M000007",
+     "RECEIVED"
+    ],
+    [
+     "M000009",
+     "T000001",
+     9,
+     "CLOSE",
+     "north",
+     "south",
+     "M000008",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A07",
+    "repeated CLOSE"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C28",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A07",
+    "NOTE after CLOSE"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C29",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "NOTE",
+     "north",
+     "south",
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A07",
+    "invalid parent type: RESPONSE to ACK"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "MISSING_ACK"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C30",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000003",
+     "COMPLETED"
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A07",
+    "invalid parent type: REQUEST to RESPONSE"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C31",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "REQUEST",
+     "north",
+     "south",
+     "M000002",
+     null
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000004",
+     "COMPLETED"
+    ],
+    [
+     "M000006",
+     "T000001",
+     6,
+     "ACK",
+     "north",
+     "south",
+     "M000005",
+     "RECEIVED"
+    ],
+    [
+     "M000007",
+     "T000001",
+     7,
+     "CLOSE",
+     "north",
+     "south",
+     "M000006",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "B-3.5 CLOSE without any ACK"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "MISSING_RESPONSE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C32",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "CLOSE",
+     "north",
+     "south",
+     "M000001",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "REOPEN while OPEN"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C33",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "REOPEN",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "REOPEN with wrong parent while CLOSED"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C34",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "REOPEN",
+     "north",
+     "south",
+     "M000003",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "late ACK after CLOSE"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "DUPLICATE_ACK",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C35",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "sticky violation, later valid reclose"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C36",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "NOTE",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000006",
+     "T000001",
+     6,
+     "REOPEN",
+     "north",
+     "south",
+     "M000004",
+     null
+    ],
+    [
+     "M000007",
+     "T000001",
+     7,
+     "REQUEST",
+     "north",
+     "south",
+     "M000006",
+     null
+    ],
+    [
+     "M000008",
+     "T000001",
+     8,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000007",
+     "COMPLETED"
+    ],
+    [
+     "M000009",
+     "T000001",
+     9,
+     "ACK",
+     "north",
+     "south",
+     "M000008",
+     "RECEIVED"
+    ],
+    [
+     "M000010",
+     "T000001",
+     10,
+     "CLOSE",
+     "north",
+     "south",
+     "M000009",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "CLOSE with wrong participants"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C37",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "south",
+     "north",
+     "M000003",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "NOTE without pair restriction"
+   ],
+   "expected": {
+    "eligible": [
+     "T000001"
+    ],
+    "retained": []
+   },
+   "id": "C38",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "NOTE",
+     "east",
+     "west",
+     "M000001",
+     null
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "ACK",
+     "north",
+     "south",
+     "M000003",
+     "RECEIVED"
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "CLOSE",
+     "north",
+     "south",
+     "M000004",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "NO_REQUEST with CLOSE"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "NO_REQUEST",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C39",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "NOTE",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "CLOSE",
+     "north",
+     "south",
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "MISSING_RESPONSE after a complete cycle"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "MISSING_RESPONSE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C40",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "REQUEST",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A08",
+    "evidence reference, both threads otherwise eligible"
+   ],
+   "expected": {
+    "eligible": [
+     "T000002"
+    ],
+    "retained": [
+     {
+      "reasons": [
+       "CROSS_THREAD_EVIDENCE"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C41",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000011",
+     "T000002",
+     11,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null,
+     {
+      "evidence": [
+       "M000001"
+      ]
+     }
+    ],
+    [
+     "M000012",
+     "T000002",
+     12,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000011",
+     "COMPLETED"
+    ],
+    [
+     "M000013",
+     "T000002",
+     13,
+     "ACK",
+     "north",
+     "south",
+     "M000012",
+     "RECEIVED"
+    ],
+    [
+     "M000014",
+     "T000002",
+     14,
+     "CLOSE",
+     "north",
+     "south",
+     "M000013",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A08",
+    "recovery reference, both threads otherwise eligible"
+   ],
+   "expected": {
+    "eligible": [
+     "T000002"
+    ],
+    "retained": [
+     {
+      "reasons": [
+       "CROSS_THREAD_RECOVERY"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C42",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000011",
+     "T000002",
+     11,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null,
+     {
+      "recovery": [
+       "M000001"
+      ]
+     }
+    ],
+    [
+     "M000012",
+     "T000002",
+     12,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000011",
+     "COMPLETED"
+    ],
+    [
+     "M000013",
+     "T000002",
+     13,
+     "ACK",
+     "north",
+     "south",
+     "M000012",
+     "RECEIVED"
+    ],
+    [
+     "M000014",
+     "T000002",
+     14,
+     "CLOSE",
+     "north",
+     "south",
+     "M000013",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A08",
+    "continuation reference, both threads otherwise eligible"
+   ],
+   "expected": {
+    "eligible": [
+     "T000002"
+    ],
+    "retained": [
+     {
+      "reasons": [
+       "CROSS_THREAD_CONTINUATION"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C43",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000011",
+     "T000002",
+     11,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null,
+     {
+      "continuation": [
+       "M000001"
+      ]
+     }
+    ],
+    [
+     "M000012",
+     "T000002",
+     12,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000011",
+     "COMPLETED"
+    ],
+    [
+     "M000013",
+     "T000002",
+     13,
+     "ACK",
+     "north",
+     "south",
+     "M000012",
+     "RECEIVED"
+    ],
+    [
+     "M000014",
+     "T000002",
+     14,
+     "CLOSE",
+     "north",
+     "south",
+     "M000013",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A08",
+    "dependencies reference, both threads otherwise eligible"
+   ],
+   "expected": {
+    "eligible": [
+     "T000002"
+    ],
+    "retained": [
+     {
+      "reasons": [
+       "CROSS_THREAD_DEPENDENCY"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C44",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000011",
+     "T000002",
+     11,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null,
+     {
+      "dependencies": [
+       "M000001"
+      ]
+     }
+    ],
+    [
+     "M000012",
+     "T000002",
+     12,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000011",
+     "COMPLETED"
+    ],
+    [
+     "M000013",
+     "T000002",
+     13,
+     "ACK",
+     "north",
+     "south",
+     "M000012",
+     "RECEIVED"
+    ],
+    [
+     "M000014",
+     "T000002",
+     14,
+     "CLOSE",
+     "north",
+     "south",
+     "M000013",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A08",
+    "cross-thread NOTE reply"
+   ],
+   "expected": {
+    "eligible": [
+     "T000002"
+    ],
+    "retained": [
+     {
+      "reasons": [
+       "CROSS_THREAD_REPLY"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C45",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000011",
+     "T000002",
+     11,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000012",
+     "T000002",
+     12,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000011",
+     "COMPLETED"
+    ],
+    [
+     "M000013",
+     "T000002",
+     13,
+     "ACK",
+     "north",
+     "south",
+     "M000012",
+     "RECEIVED"
+    ],
+    [
+     "M000014",
+     "T000002",
+     14,
+     "NOTE",
+     "north",
+     "south",
+     "M000001",
+     null
+    ],
+    [
+     "M000015",
+     "T000002",
+     15,
+     "CLOSE",
+     "north",
+     "south",
+     "M000013",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A08",
+    "same-thread reference is not a blocker"
+   ],
+   "expected": {
+    "eligible": [
+     "T000001"
+    ],
+    "retained": []
+   },
+   "id": "C46",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null,
+     {
+      "dependencies": [
+       "M000002"
+      ],
+      "evidence": [
+       "M000001"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "A08",
+    "edge from a retained thread"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "CROSS_THREAD_DEPENDENCY"
+      ],
+      "thread_id": "T000001"
+     },
+     {
+      "reasons": [
+       "MISSING_RESPONSE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000002"
+     }
+    ]
+   },
+   "id": "C47",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000011",
+     "T000002",
+     11,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null,
+     {
+      "dependencies": [
+       "M000001"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "B-3.4 cross-thread invalid parent protects target"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "CROSS_THREAD_REPLY"
+      ],
+      "thread_id": "T000001"
+     },
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000002"
+     }
+    ]
+   },
+   "id": "C48",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000011",
+     "T000002",
+     11,
+     "REQUEST",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000012",
+     "T000002",
+     12,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000011",
+     "COMPLETED"
+    ],
+    [
+     "M000013",
+     "T000002",
+     13,
+     "ACK",
+     "north",
+     "south",
+     "M000012",
+     "RECEIVED"
+    ],
+    [
+     "M000014",
+     "T000002",
+     14,
+     "CLOSE",
+     "north",
+     "south",
+     "M000013",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "B-3.6 same id in several fields and in in_reply_to"
+   ],
+   "expected": {
+    "eligible": [
+     "T000002"
+    ],
+    "retained": [
+     {
+      "reasons": [
+       "CROSS_THREAD_EVIDENCE",
+       "CROSS_THREAD_DEPENDENCY",
+       "CROSS_THREAD_REPLY"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C49",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000011",
+     "T000002",
+     11,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000012",
+     "T000002",
+     12,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000011",
+     "COMPLETED"
+    ],
+    [
+     "M000013",
+     "T000002",
+     13,
+     "ACK",
+     "north",
+     "south",
+     "M000012",
+     "RECEIVED"
+    ],
+    [
+     "M000014",
+     "T000002",
+     14,
+     "NOTE",
+     "north",
+     "south",
+     "M000001",
+     null,
+     {
+      "dependencies": [
+       "M000001"
+      ],
+      "evidence": [
+       "M000001"
+      ]
+     }
+    ],
+    [
+     "M000015",
+     "T000002",
+     15,
+     "CLOSE",
+     "north",
+     "south",
+     "M000013",
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "union and table order"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "DUPLICATE_RESPONSE",
+       "INCOMPLETE_RESPONSE",
+       "MISSING_ACK",
+       "REJECTED_ACK",
+       "OPEN_OR_REOPENED",
+       "CROSS_THREAD_RECOVERY",
+       "CROSS_THREAD_CONTINUATION"
+      ],
+      "thread_id": "T000001"
+     },
+     {
+      "reasons": [
+       "NO_REQUEST",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000002"
+     }
+    ]
+   },
+   "id": "C50",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000001",
+     2,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000003",
+     "T000001",
+     3,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "HOLD"
+    ],
+    [
+     "M000004",
+     "T000001",
+     4,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000002",
+     "COMPLETED"
+    ],
+    [
+     "M000005",
+     "T000001",
+     5,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000002",
+     "COMPLETED"
+    ],
+    [
+     "M000006",
+     "T000001",
+     6,
+     "ACK",
+     "north",
+     "south",
+     "M000004",
+     "REJECTED"
+    ],
+    [
+     "M000007",
+     "T000001",
+     7,
+     "CLOSE",
+     "north",
+     "south",
+     "M000006",
+     null
+    ],
+    [
+     "M000008",
+     "T000002",
+     8,
+     "NOTE",
+     "north",
+     "south",
+     null,
+     null,
+     {
+      "continuation": [
+       "M000002"
+      ],
+      "recovery": [
+       "M000001"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "RESPONSE in another thread"
+   ],
+   "expected": {
+    "eligible": [],
+    "retained": [
+     {
+      "reasons": [
+       "MISSING_RESPONSE",
+       "OPEN_OR_REOPENED",
+       "CROSS_THREAD_REPLY"
+      ],
+      "thread_id": "T000001"
+     },
+     {
+      "reasons": [
+       "INVALID_LIFECYCLE",
+       "NO_REQUEST",
+       "MISSING_ACK",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000002"
+     }
+    ]
+   },
+   "id": "C51",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000011",
+     "T000002",
+     2,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "interleaved threads, lexical thread order"
+   ],
+   "expected": {
+    "eligible": [
+     "T000002",
+     "T000010"
+    ],
+    "retained": [
+     {
+      "reasons": [
+       "MISSING_RESPONSE",
+       "OPEN_OR_REOPENED"
+      ],
+      "thread_id": "T000003"
+     }
+    ]
+   },
+   "id": "C52",
+   "messages": [
+    [
+     "M000001",
+     "T000010",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000011",
+     "T000002",
+     2,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000002",
+     "T000010",
+     3,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000001",
+     "COMPLETED"
+    ],
+    [
+     "M000012",
+     "T000002",
+     4,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000011",
+     "COMPLETED"
+    ],
+    [
+     "M000003",
+     "T000010",
+     5,
+     "ACK",
+     "north",
+     "south",
+     "M000002",
+     "RECEIVED"
+    ],
+    [
+     "M000013",
+     "T000002",
+     6,
+     "ACK",
+     "north",
+     "south",
+     "M000012",
+     "RECEIVED"
+    ],
+    [
+     "M000004",
+     "T000010",
+     7,
+     "CLOSE",
+     "north",
+     "south",
+     "M000003",
+     null
+    ],
+    [
+     "M000014",
+     "T000002",
+     8,
+     "CLOSE",
+     "north",
+     "south",
+     "M000013",
+     null
+    ],
+    [
+     "M000021",
+     "T000003",
+     9,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "covers": [
+    "NOTE reply into a retained thread keeps source eligible"
+   ],
+   "expected": {
+    "eligible": [
+     "T000002"
+    ],
+    "retained": [
+     {
+      "reasons": [
+       "MISSING_RESPONSE",
+       "OPEN_OR_REOPENED",
+       "CROSS_THREAD_REPLY"
+      ],
+      "thread_id": "T000001"
+     }
+    ]
+   },
+   "id": "C53",
+   "messages": [
+    [
+     "M000001",
+     "T000001",
+     1,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000011",
+     "T000002",
+     2,
+     "REQUEST",
+     "north",
+     "south",
+     null,
+     null
+    ],
+    [
+     "M000012",
+     "T000002",
+     3,
+     "RESPONSE",
+     "south",
+     "north",
+     "M000011",
+     "COMPLETED"
+    ],
+    [
+     "M000013",
+     "T000002",
+     4,
+     "ACK",
+     "north",
+     "south",
+     "M000012",
+     "RECEIVED"
+    ],
+    [
+     "M000014",
+     "T000002",
+     5,
+     "NOTE",
+     "west",
+     "east",
+     "M000001",
+     null
+    ],
+    [
+     "M000015",
+     "T000002",
+     6,
+     "CLOSE",
+     "north",
+     "south",
+     "M000013",
+     null
+    ]
+   ]
+  }
+ ],
+ "oracle": "classification",
+ "row_format": [
+  "message_id",
+  "thread_id",
+  "sequence",
+  "type",
+  "sender",
+  "recipient",
+  "in_reply_to",
+  "status",
+  "references (optional, missing fields are empty lists)"
+ ],
+ "spec": "v1.1 section 3 with I-1"
+}

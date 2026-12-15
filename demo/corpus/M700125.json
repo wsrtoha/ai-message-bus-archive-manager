@@ -1,0 +1,18 @@
+{
+  "text": "Please confirm the reading room shelf for row 30.",
+  "references": {
+    "evidence": [],
+    "recovery": [],
+    "continuation": [],
+    "dependencies": []
+  },
+  "status": null,
+  "in_reply_to": null,
+  "type": "REQUEST",
+  "recipient": "south",
+  "sender": "north",
+  "sequence": 5437,
+  "thread_id": "T400642",
+  "message_id": "M700125",
+  "schema_version": "1.0"
+}

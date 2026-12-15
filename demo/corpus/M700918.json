@@ -1,0 +1,18 @@
+{
+ "text": "Closing this thread.",
+ "references": {
+  "evidence": [],
+  "recovery": [],
+  "continuation": [],
+  "dependencies": []
+ },
+ "status": null,
+ "in_reply_to": "M700422",
+ "type": "CLOSE",
+ "recipient": "east",
+ "sender": "south",
+ "sequence": 8608,
+ "thread_id": "T400591",
+ "message_id": "M700918",
+ "schema_version": "1.0"
+}

@@ -1,0 +1,18 @@
+{
+  "text": "Can you check the tide table, row 39?",
+  "references": {
+    "evidence": [],
+    "recovery": [],
+    "continuation": [],
+    "dependencies": []
+  },
+  "status": null,
+  "in_reply_to": "M701210",
+  "type": "REQUEST",
+  "recipient": "north",
+  "sender": "west",
+  "sequence": 10173,
+  "thread_id": "T400462",
+  "message_id": "M701339",
+  "schema_version": "1.0"
+}

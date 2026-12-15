@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "message_id": "M700034",
+  "thread_id": "T400179",
+  "sequence": 5129,
+  "sender": "east",
+  "recipient": "north",
+  "type": "REQUEST",
+  "in_reply_to": null,
+  "status": null,
+  "references": {
+    "evidence": [],
+    "recovery": [],
+    "continuation": [],
+    "dependencies": []
+  },
+  "text": "Please confirm the ferry timetable for row 23."
+}

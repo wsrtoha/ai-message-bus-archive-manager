@@ -1,0 +1,178 @@
+{
+ "bundle_id": "497231fcba85707daed13c0e188c01442f73e17ea0293852c417c92e08adaa99",
+ "corpus_source_sha256": "ba12a7375f99b70d9bedebd2691320ba03d9003472fe9f9db73720666a5c6ba0",
+ "counts": {
+  "FAIL": 0,
+  "LIMITATION": 2,
+  "PASS": 13
+ },
+ "demos": [
+  {
+   "id": "D01",
+   "observed": {
+    "bytes_selected": 77695,
+    "counts": {
+     "eligible": 24,
+     "messages_selected": 223,
+     "retained": 16,
+     "threads": 40
+    },
+    "exit": 0,
+    "reasons_seen": [
+     "CROSS_THREAD_DEPENDENCY",
+     "CROSS_THREAD_EVIDENCE",
+     "DUPLICATE_RESPONSE",
+     "INCOMPLETE_RESPONSE",
+     "INVALID_LIFECYCLE",
+     "MISSING_ACK",
+     "MISSING_RESPONSE",
+     "OPEN_OR_REOPENED",
+     "REJECTED_ACK"
+    ]
+   },
+   "status": "PASS",
+   "title": "Plan matches the generator's designed classification"
+  },
+  {
+   "id": "D02",
+   "observed": {
+    "bundle_id": "497231fcba85707daed13c0e188c01442f73e17ea0293852c417c92e08adaa99",
+    "exit": 0,
+    "result": "CREATED"
+   },
+   "status": "PASS",
+   "title": "Archive creates one verified bundle"
+  },
+  {
+   "id": "D03",
+   "observed": {
+    "exit": 0,
+    "result": "EXISTING",
+    "same_id": true
+   },
+   "status": "PASS",
+   "title": "Archiving the same snapshot again is idempotent"
+  },
+  {
+   "id": "D04",
+   "observed": {
+    "bytes": 77695,
+    "exit": 0,
+    "messages": 223,
+    "result": "VALID",
+    "threads": 24
+   },
+   "status": "PASS",
+   "title": "Verify with a trusted expected id"
+  },
+  {
+   "id": "D05",
+   "observed": {
+    "bytes_identical": true,
+    "exit": 0,
+    "records": 10,
+    "thread": "T400108"
+   },
+   "status": "PASS",
+   "title": "Get a whole thread: original bytes in sequence order"
+  },
+  {
+   "id": "D06",
+   "observed": {
+    "exit": 0,
+    "message": "M701231",
+    "records": 1
+   },
+   "status": "PASS",
+   "title": "Get one message"
+  },
+  {
+   "id": "D07",
+   "observed": {
+    "code": "NOT_FOUND",
+    "exit": 4,
+    "thread": "T400194"
+   },
+   "status": "PASS",
+   "title": "A retained thread is not in the bundle"
+  },
+  {
+   "id": "D08",
+   "observed": {
+    "bytes_identical": true,
+    "exit": 0,
+    "messages": 223,
+    "result": "RESTORED"
+   },
+   "status": "PASS",
+   "title": "Restore writes byte-identical originals to a new directory"
+  },
+  {
+   "id": "D09",
+   "observed": {
+    "code": "TARGET_EXISTS",
+    "exit": 3
+   },
+   "status": "PASS",
+   "title": "Restore never overwrites an existing target"
+  },
+  {
+   "id": "D10",
+   "observed": {
+    "code_copy": "BUNDLE_INTEGRITY",
+    "exit_copy": 3,
+    "exit_original": 0,
+    "result_original": "VALID"
+   },
+   "status": "PASS",
+   "title": "One flipped bit in a disposable copy is refused; the original stays valid"
+  },
+  {
+   "id": "D11",
+   "observed": {
+    "code": "BUNDLE_INTEGRITY",
+    "exit": 3
+   },
+   "status": "PASS",
+   "title": "A wrong expected id is refused"
+  },
+  {
+   "id": "D12",
+   "observed": {
+    "code_with_pin": "BUNDLE_INTEGRITY",
+    "exit_with_pin": 3,
+    "exit_without_pin": 0,
+    "result_without_pin": "VALID"
+   },
+   "status": "LIMITATION",
+   "title": "Coordinated rewrite: accepted without a trusted id, refused with one"
+  },
+  {
+   "id": "D13",
+   "observed": {
+    "code": "INPUT_SCHEMA",
+    "exit": 2
+   },
+   "status": "PASS",
+   "title": "A restored subset with outbound references is not a valid plan input"
+  },
+  {
+   "id": "D14",
+   "observed": {
+    "connect": "denied",
+    "socket": "denied",
+    "subprocess": "denied"
+   },
+   "status": "LIMITATION",
+   "title": "Network guard positive control (in-process audit hook, not an OS sandbox)"
+  },
+  {
+   "id": "D15",
+   "observed": {
+    "unchanged": true
+   },
+   "status": "PASS",
+   "title": "The source snapshot is unchanged after every command"
+  }
+ ]
+}

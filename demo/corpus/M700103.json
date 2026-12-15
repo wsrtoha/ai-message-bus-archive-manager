@@ -1,0 +1,18 @@
+{
+ "schema_version": "1.0",
+ "message_id": "M700103",
+ "thread_id": "T400308",
+ "sequence": 5353,
+ "sender": "north",
+ "recipient": "south",
+ "type": "REQUEST",
+ "in_reply_to": null,
+ "status": null,
+ "references": {
+  "evidence": [],
+  "recovery": [],
+  "continuation": [],
+  "dependencies": []
+ },
+ "text": "Can you check the bakery inventory, row 27?"
+}

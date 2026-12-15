@@ -1,0 +1,18 @@
+{
+ "text": "Can you check the ferry timetable, row 28?",
+ "references": {
+  "evidence": [],
+  "recovery": [],
+  "continuation": [],
+  "dependencies": []
+ },
+ "status": null,
+ "in_reply_to": "M700825",
+ "type": "REQUEST",
+ "recipient": "north",
+ "sender": "west",
+ "sequence": 8518,
+ "thread_id": "T400910",
+ "message_id": "M700904",
+ "schema_version": "1.0"
+}

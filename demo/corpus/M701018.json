@@ -1,0 +1,18 @@
+{
+  "text": "Can you check the lighthouse log, row 31?",
+  "references": {
+    "evidence": [],
+    "recovery": [],
+    "continuation": [],
+    "dependencies": []
+  },
+  "status": null,
+  "in_reply_to": "M700965",
+  "type": "REQUEST",
+  "recipient": "east",
+  "sender": "west",
+  "sequence": 8964,
+  "thread_id": "T400586",
+  "message_id": "M701018",
+  "schema_version": "1.0"
+}

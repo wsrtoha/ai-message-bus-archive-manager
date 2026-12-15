@@ -1,0 +1,18 @@
+{
+  "text": "Confirmed: the bakery inventory, row 34, matches the second pass.",
+  "references": {
+    "evidence": [],
+    "recovery": [],
+    "continuation": [],
+    "dependencies": []
+  },
+  "status": "COMPLETED",
+  "in_reply_to": "M700949",
+  "type": "RESPONSE",
+  "recipient": "south",
+  "sender": "west",
+  "sequence": 9525,
+  "thread_id": "T400505",
+  "message_id": "M701185",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,44 @@
+[
+ {
+  "rule": "P-3",
+  "path": "tests/oracle/regressions-v0.1.2.json",
+  "line": 59,
+  "line_sha256": "cf872e26092c4d4291e7a9de2a6518ade9926193deb72a59f067af6453efa644",
+  "reason": "SCANNER_REGRESSION_PROBE"
+ },
+ {
+  "rule": "P-3",
+  "path": "tests/oracle/regressions-v0.1.2.json",
+  "line": 69,
+  "line_sha256": "461885a626698bdb80881892640a69ffa5061b192bffb6b26a958b09a0fff572",
+  "reason": "SCANNER_REGRESSION_PROBE"
+ },
+ {
+  "rule": "P-3",
+  "path": "tests/oracle/regressions-v0.1.2.json",
+  "line": 87,
+  "line_sha256": "cbe8a43e64928fd66c44497a28e53877f23117243d28b3d18e34508a3a7ed3ae",
+  "reason": "SCANNER_REGRESSION_PROBE"
+ },
+ {
+  "rule": "P-3",
+  "path": "tests/oracle/regressions-v0.1.2.json",
+  "line": 113,
+  "line_sha256": "0d1958eb91b7d15a1be52de575f3c4676cceedece1264fec8e1e707804fbc046",
+  "reason": "SCANNER_REGRESSION_PROBE"
+ },
+ {
+  "rule": "P-1",
+  "path": "LICENSE",
+  "line": 4,
+  "line_sha256": "2092e59bcb57103b189a1c626fdde10acc7b2e767233dcd09ef255e040c632b3",
+  "reason": "LICENSE_CANONICAL_URL"
+ },
+ {
+  "rule": "P-1",
+  "path": "LICENSE",
+  "line": 196,
+  "line_sha256": "424a3b75a836a1b3070dc187fcfcbd02c0c64e15cbfbc6e5e762d1a3f98a9f7f",
+  "reason": "LICENSE_CANONICAL_URL"
+ }
+]

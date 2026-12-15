@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "message_id": "M701254",
+  "thread_id": "T400491",
+  "sequence": 9785,
+  "sender": "east",
+  "recipient": "south",
+  "type": "RESPONSE",
+  "in_reply_to": "M701208",
+  "status": "COMPLETED",
+  "references": {
+    "evidence": [],
+    "recovery": [],
+    "continuation": [],
+    "dependencies": []
+  },
+  "text": "Confirmed: the seed catalog, row 47, matches the second pass."
+}

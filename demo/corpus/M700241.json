@@ -1,0 +1,1 @@
+{"schema_version":"1.0","message_id":"M700241","thread_id":"T400415","sequence":5958,"sender":"west","recipient":"east","type":"RESPONSE","in_reply_to":"M700079","status":"COMPLETED","references":{"evidence":[],"recovery":[],"continuation":[],"dependencies":[]},"text":"Confirmed: the bicycle repair queue, row 28, matches the second pass."}

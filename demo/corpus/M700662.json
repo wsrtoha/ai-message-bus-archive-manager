@@ -1,0 +1,18 @@
+{
+ "schema_version": "1.0",
+ "message_id": "M700662",
+ "thread_id": "T400933",
+ "sequence": 7514,
+ "sender": "south",
+ "recipient": "north",
+ "type": "REOPEN",
+ "in_reply_to": "M700529",
+ "status": null,
+ "references": {
+  "evidence": [],
+  "recovery": [],
+  "continuation": [],
+  "dependencies": []
+ },
+ "text": "Reopening for one more question."
+}

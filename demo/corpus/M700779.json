@@ -1,0 +1,20 @@
+{
+ "schema_version": "1.0",
+ "message_id": "M700779",
+ "thread_id": "T400861",
+ "sequence": 8055,
+ "sender": "south",
+ "recipient": "east",
+ "type": "REQUEST",
+ "in_reply_to": null,
+ "status": null,
+ "references": {
+  "evidence": [
+   "M700064"
+  ],
+  "recovery": [],
+  "continuation": [],
+  "dependencies": []
+ },
+ "text": "Can you check the pottery kiln rota, row 37?"
+}

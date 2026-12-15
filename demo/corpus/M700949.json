@@ -1,0 +1,1 @@
+{"schema_version":"1.0","message_id":"M700949","thread_id":"T400505","sequence":8734,"sender":"south","recipient":"west","type":"REQUEST","in_reply_to":"M700735","status":null,"references":{"evidence":[],"recovery":[],"continuation":[],"dependencies":[]},"text":"Can you check the bakery inventory, row 44?"}

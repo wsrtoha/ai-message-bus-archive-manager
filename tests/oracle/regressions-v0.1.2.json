@@ -1,0 +1,197 @@
+{
+ "cases": [
+  {
+   "expected": {
+    "code": "IO_ERROR",
+    "detail_code": "IO_FAILED",
+    "exit": 3
+   },
+   "finding": "F-07",
+   "id": "R101",
+   "note": "descriptor count unchanged after each call; empty persistent lock may remain; no bundle; umask restored",
+   "repeat": 3,
+   "setup": "archive_new_lock_fchmod_eio"
+  },
+  {
+   "expected": {
+    "code": "IO_ERROR",
+    "detail_code": "IO_FAILED",
+    "exit": 3
+   },
+   "finding": "F-07",
+   "id": "R102",
+   "note": "descriptor count unchanged; lock inode, size and mode unchanged; no bundle; umask restored",
+   "repeat": 3,
+   "setup": "archive_existing_lock_fstat_eio"
+  },
+  {
+   "expected": {
+    "code": "IO_ERROR",
+    "detail_code": "IO_FAILED",
+    "exit": 3
+   },
+   "finding": "F-07",
+   "id": "R103",
+   "note": "first fstat after opening the source fails; descriptor count unchanged",
+   "repeat": 3,
+   "setup": "archive_every_fstat_eio"
+  },
+  {
+   "expected": {
+    "code": "IO_ERROR",
+    "detail_code": "IO_FAILED",
+    "exit": 3
+   },
+   "finding": "F-07",
+   "id": "R104",
+   "note": "descriptor count unchanged; no target; umask restored",
+   "repeat": 3,
+   "setup": "restore_new_lock_fchmod_eio"
+  },
+  {
+   "expected_rules": [
+    "P-3"
+   ],
+   "finding": "F-08",
+   "id": "R105",
+   "note": "leading zero: ambiguous spelling is reported",
+   "setup": "check_text",
+   "text": "address 010.1.2.3"
+  },
+  {
+   "expected_rules": [
+    "P-3"
+   ],
+   "finding": "F-08",
+   "id": "R106",
+   "note": "leading zeros in every octet",
+   "setup": "check_text",
+   "text": "address 01.02.03.04"
+  },
+  {
+   "expected_rules": [],
+   "finding": "F-08",
+   "id": "R107",
+   "note": "not an address",
+   "setup": "check_text",
+   "text": "address 999.1.2.3"
+  },
+  {
+   "expected_rules": [
+    "P-3"
+   ],
+   "finding": "F-08",
+   "id": "R108",
+   "note": "leading zero inside a documentation range is still ambiguous",
+   "setup": "check_text",
+   "text": "address 192.0.2.010"
+  },
+  {
+   "expected_rules": [],
+   "finding": "F-08",
+   "id": "R109",
+   "note": "documentation range",
+   "setup": "check_text",
+   "text": "address 198.51.100.7"
+  },
+  {
+   "expected_rules": [],
+   "finding": "F-08",
+   "id": "R110",
+   "note": "documentation range",
+   "setup": "check_text",
+   "text": "address 203.0.113.255"
+  },
+  {
+   "expected_rules": [
+    "P-3"
+   ],
+   "finding": "F-08",
+   "id": "R111",
+   "note": "private range is reported",
+   "setup": "check_text",
+   "text": "address 10.0.0.1"
+  },
+  {
+   "expected_exit": 2,
+   "finding": "F-09",
+   "id": "R112",
+   "note": "configured private checks never downgrade silently; output never shows a term, a pattern or a configured path",
+   "setup": "denylist_missing"
+  },
+  {
+   "expected_exit": 2,
+   "finding": "F-09",
+   "id": "R113",
+   "note": "configured private checks never downgrade silently; output never shows a term, a pattern or a configured path",
+   "setup": "patterns_missing"
+  },
+  {
+   "expected_exit": 2,
+   "finding": "F-09",
+   "id": "R114",
+   "note": "configured private checks never downgrade silently; output never shows a term, a pattern or a configured path",
+   "setup": "denylist_is_directory"
+  },
+  {
+   "expected_exit": 2,
+   "finding": "F-09",
+   "id": "R115",
+   "note": "configured private checks never downgrade silently; output never shows a term, a pattern or a configured path",
+   "setup": "denylist_only_comments"
+  },
+  {
+   "expected_exit": 2,
+   "finding": "F-09",
+   "id": "R116",
+   "note": "configured private checks never downgrade silently; output never shows a term, a pattern or a configured path",
+   "setup": "patterns_malformed_regex"
+  },
+  {
+   "expected_exit": 2,
+   "finding": "F-09",
+   "id": "R117",
+   "note": "configured private checks never downgrade silently; output never shows a term, a pattern or a configured path",
+   "setup": "patterns_only_comments"
+  },
+  {
+   "expected_exit": 2,
+   "finding": "F-09",
+   "id": "R118",
+   "note": "configured private checks never downgrade silently; output never shows a term, a pattern or a configured path",
+   "setup": "denylist_not_utf8"
+  },
+  {
+   "expected_exit": 0,
+   "finding": "F-09",
+   "id": "R119",
+   "note": "configured private checks never downgrade silently; output never shows a term, a pattern or a configured path",
+   "setup": "both_unset"
+  },
+  {
+   "expected_exit": 0,
+   "finding": "F-09",
+   "id": "R120",
+   "note": "configured private checks never downgrade silently; output never shows a term, a pattern or a configured path",
+   "setup": "denylist_valid_term_absent"
+  },
+  {
+   "expected_exit": 1,
+   "finding": "F-09",
+   "id": "R121",
+   "note": "configured private checks never downgrade silently; output never shows a term, a pattern or a configured path",
+   "setup": "denylist_valid_term_present"
+  },
+  {
+   "expected_exit": 1,
+   "finding": "F-09",
+   "id": "R122",
+   "note": "configured private checks never downgrade silently; output never shows a term, a pattern or a configured path",
+   "setup": "patterns_valid_match_present"
+  }
+ ],
+ "note": "Appended after v0.1.1; earlier oracle files unchanged. Frozen before any v0.1.2 code change.",
+ "oracle": "regressions",
+ "source": "independent re-review of v0.1.1 (F-07..F-09)",
+ "version": "0.1.2"
+}

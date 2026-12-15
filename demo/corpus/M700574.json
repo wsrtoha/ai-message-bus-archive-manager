@@ -1,0 +1,1 @@
+{"schema_version": "1.0", "message_id": "M700574", "thread_id": "T400443", "sequence": 7219, "sender": "north", "recipient": "south", "type": "RESPONSE", "in_reply_to": "M700237", "status": "COMPLETED", "references": {"evidence": [], "recovery": [], "continuation": [], "dependencies": []}, "text": "Confirmed: the beehive census, row 38, matches the second pass."}

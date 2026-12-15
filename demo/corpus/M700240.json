@@ -1,0 +1,1 @@
+{"schema_version":"1.0","message_id":"M700240","thread_id":"T400308","sequence":5950,"sender":"north","recipient":"south","type":"ACK","in_reply_to":"M700183","status":"REJECTED","references":{"evidence":[],"recovery":[],"continuation":[],"dependencies":[]},"text":"The totals differ; please recount."}

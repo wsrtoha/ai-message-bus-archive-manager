@@ -1,0 +1,10 @@
+{
+ "oracle": "license-reason-controls-errata",
+ "applies_to": "tests/oracle/license-reason-v0.1.5-license-r2.json",
+ "note": "The frozen oracle file is never edited. A row that was wrong when it was frozen is superseded here, with the reason.",
+ "cases": [
+  {"id": "L506", "was": {"expected_exit": 1},
+   "now": {"setup": "absent_license", "expected_exit": 1},
+   "reason": "As frozen, L506 pinned an entry to a path outside the reason's own scope, so the scanner refuses it with exit 2 before staleness is ever considered. The intended property, that an entry for something no longer in the tree is stale rather than silently accepted, has to be tested inside the scope: the entry stays at rule P-1 and path LICENSE and the tree carries no LICENSE file. The author found this when the control ran against the corrected code; the out-of-scope refusal it first produced is itself covered by L502."}
+ ]
+}

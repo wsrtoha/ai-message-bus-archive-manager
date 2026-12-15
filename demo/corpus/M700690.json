@@ -1,0 +1,18 @@
+{
+ "schema_version": "1.0",
+ "message_id": "M700690",
+ "thread_id": "T400108",
+ "sequence": 7647,
+ "sender": "west",
+ "recipient": "east",
+ "type": "RESPONSE",
+ "in_reply_to": "M700018",
+ "status": "COMPLETED",
+ "references": {
+  "evidence": [],
+  "recovery": [],
+  "continuation": [],
+  "dependencies": []
+ },
+ "text": "Confirmed: the lighthouse log, row 5, matches the second pass."
+}

@@ -1,0 +1,1649 @@
+{
+ "cases": [
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E001",
+   "note": "sequence written as 1.0",
+   "setup": "float_sequence"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E002",
+   "note": "sequence written as 1e3",
+   "setup": "exponent_sequence"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E003",
+   "note": "NaN token",
+   "setup": "nan_token"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E004",
+   "note": "Infinity token",
+   "setup": "infinity_token"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E005",
+   "note": "-Infinity token",
+   "setup": "neg_infinity_token"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E006",
+   "note": "eleven-digit integer token",
+   "setup": "int_11_digits"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E007",
+   "note": "2147483648",
+   "setup": "int_10_digits_out_of_range"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E008",
+   "note": "sequence 0",
+   "setup": "sequence_zero"
+  },
+  {
+   "expected": null,
+   "group": "parser",
+   "id": "E009",
+   "note": "sequence 2147483647 is valid",
+   "setup": "sequence_max"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E010",
+   "note": "true where an integer is required",
+   "setup": "bool_sequence"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E011",
+   "note": "\\u0000 inside text",
+   "setup": "escaped_nul_in_text"
+  },
+  {
+   "expected": null,
+   "group": "parser",
+   "id": "E012",
+   "note": "I-4: escaped TAB and LF inside text are allowed",
+   "setup": "escaped_tab_lf_in_text"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E013",
+   "note": "I-4: TAB in an enum string",
+   "setup": "escaped_tab_in_status_enum"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E014",
+   "note": "I-4: LF in an id string",
+   "setup": "escaped_lf_in_thread_id"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E015",
+   "note": "I-4: control character in a key",
+   "setup": "control_in_key"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E016",
+   "note": "unescaped TAB inside a string",
+   "setup": "raw_tab_in_string"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E017",
+   "note": "unescaped LF inside a string",
+   "setup": "raw_lf_in_string"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E018",
+   "note": "\\ud800 inside text",
+   "setup": "lone_surrogate_in_text"
+  },
+  {
+   "expected": null,
+   "group": "parser",
+   "id": "E019",
+   "note": "escaped valid pair decodes to one astral character",
+   "setup": "surrogate_pair_in_text"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E020",
+   "note": "UTF-8 byte order mark",
+   "setup": "bom_prefix"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E021",
+   "note": "byte 0xff",
+   "setup": "invalid_utf8"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E022",
+   "note": "duplicate key at depth 1",
+   "setup": "duplicate_top_key"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E023",
+   "note": "duplicate key inside references",
+   "setup": "duplicate_nested_key"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E024",
+   "note": "extra top-level field",
+   "setup": "unknown_field"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E025",
+   "note": "text field absent",
+   "setup": "missing_field"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E026",
+   "note": "references without recovery",
+   "setup": "missing_reference_field"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E027",
+   "note": "two JSON objects in one file",
+   "setup": "trailing_object"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E028",
+   "note": "array instead of object",
+   "setup": "top_level_array"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E029",
+   "note": "nesting depth exactly 8 passes the preflight, then fails the schema",
+   "setup": "depth_8"
+  },
+  {
+   "expected": {
+    "code": "INPUT_LIMIT",
+    "detail_code": "BOUND_EXCEEDED",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E030",
+   "note": "nesting depth 9 rejected by the preflight",
+   "setup": "depth_9"
+  },
+  {
+   "expected": null,
+   "group": "parser",
+   "id": "E031",
+   "note": "valid message padded with whitespace to exactly 65536 bytes",
+   "setup": "size_65536_padded"
+  },
+  {
+   "expected": {
+    "code": "INPUT_LIMIT",
+    "detail_code": "BOUND_EXCEEDED",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E032",
+   "note": "65537 bytes",
+   "setup": "size_65537_padded"
+  },
+  {
+   "expected": null,
+   "group": "parser",
+   "id": "E033",
+   "note": "text of exactly 4096 UTF-8 bytes (2048 two-byte characters)",
+   "setup": "text_4096_bytes"
+  },
+  {
+   "expected": {
+    "code": "INPUT_LIMIT",
+    "detail_code": "BOUND_EXCEEDED",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E034",
+   "note": "text of 4097 UTF-8 bytes",
+   "setup": "text_4097_bytes"
+  },
+  {
+   "expected": null,
+   "group": "parser",
+   "id": "E035",
+   "note": "32 references in one field",
+   "setup": "refs_32"
+  },
+  {
+   "expected": {
+    "code": "INPUT_LIMIT",
+    "detail_code": "BOUND_EXCEEDED",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E036",
+   "note": "33 references in one field",
+   "setup": "refs_33"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E037",
+   "note": "same id twice in one list",
+   "setup": "duplicate_in_reference_list"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E038",
+   "note": "schema_version 1.1",
+   "setup": "schema_version_other"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E039",
+   "note": "schema_version as number",
+   "setup": "schema_version_number"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E040",
+   "note": "type PING",
+   "setup": "unknown_type"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E041",
+   "note": "sender up",
+   "setup": "unknown_participant"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E042",
+   "note": "REQUEST with status COMPLETED",
+   "setup": "request_with_status"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E043",
+   "note": "RESPONSE with null status",
+   "setup": "response_null_status"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E044",
+   "note": "ACK with status COMPLETED",
+   "setup": "ack_wrong_status"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E045",
+   "note": "message_id differs from the file name",
+   "setup": "id_name_mismatch"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E046",
+   "note": "thread_id t000001",
+   "setup": "lowercase_id"
+  },
+  {
+   "expected": null,
+   "group": "parser",
+   "id": "E047",
+   "note": "CRLF and spaces as insignificant whitespace",
+   "setup": "crlf_whitespace"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E048",
+   "note": "reference to an absent id",
+   "setup": "dangling_reference"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E049",
+   "note": "reference to a later sequence",
+   "setup": "forward_reference"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E050",
+   "note": "in_reply_to equals message_id",
+   "setup": "self_reference"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "parser",
+   "id": "E051",
+   "note": "two messages share a sequence",
+   "setup": "duplicate_sequence"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "source",
+   "id": "S001",
+   "note": "symlink entry",
+   "setup": "entry_symlink"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "source",
+   "id": "S002",
+   "note": "nested directory",
+   "setup": "entry_subdirectory"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "source",
+   "id": "S003",
+   "note": "hidden file",
+   "setup": "entry_hidden"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "source",
+   "id": "S004",
+   "note": "M000001.txt",
+   "setup": "entry_wrong_extension"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "source",
+   "id": "S005",
+   "note": "M000001.JSON",
+   "setup": "entry_uppercase_extension"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "source",
+   "id": "S006",
+   "note": "regular file with two links",
+   "setup": "entry_hard_link"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "source",
+   "id": "S007",
+   "note": "named pipe",
+   "setup": "entry_fifo"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "source",
+   "id": "S008",
+   "note": "regular file with a special mode bit",
+   "setup": "entry_setuid_mode"
+  },
+  {
+   "expected": null,
+   "group": "source",
+   "id": "S009",
+   "note": "2048 valid messages",
+   "setup": "entries_2048"
+  },
+  {
+   "expected": {
+    "code": "INPUT_LIMIT",
+    "detail_code": "BOUND_EXCEEDED",
+    "exit": 2
+   },
+   "group": "source",
+   "id": "S010",
+   "note": "I-3: 2049 entries, lexically first malformed, no file opened",
+   "setup": "entries_2049_first_malformed"
+  },
+  {
+   "expected": null,
+   "group": "source",
+   "id": "S011",
+   "note": "1024 files of 65536 bytes",
+   "setup": "total_exact_64mib"
+  },
+  {
+   "expected": {
+    "code": "INPUT_LIMIT",
+    "detail_code": "BOUND_EXCEEDED",
+    "exit": 2
+   },
+   "group": "source",
+   "id": "S012",
+   "note": "1025 files of 65536 bytes",
+   "setup": "total_64mib_plus_one_file"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "source",
+   "id": "S013",
+   "note": "source directory does not exist",
+   "setup": "source_missing"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "source",
+   "id": "S014",
+   "note": "source path is a regular file",
+   "setup": "source_is_file"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "source",
+   "id": "S015",
+   "note": "a path component is a symlink",
+   "setup": "source_symlink_component"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "source",
+   "id": "S016",
+   "note": "resolved path over 4096 bytes",
+   "setup": "source_path_too_long"
+  },
+  {
+   "expected": null,
+   "group": "source",
+   "id": "S017",
+   "note": "empty snapshot",
+   "setup": "empty_source"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "workspace",
+   "id": "W001",
+   "note": "workspace not 0700",
+   "setup": "workspace_mode_0755"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "workspace",
+   "id": "W002",
+   "note": "symlink in workspace path",
+   "setup": "workspace_symlink_component"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "workspace",
+   "id": "W003",
+   "note": "workspace is a regular file",
+   "setup": "workspace_is_file"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "workspace",
+   "id": "W004",
+   "note": "workspace absent",
+   "setup": "workspace_missing"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "workspace",
+   "id": "W005",
+   "note": "same directory",
+   "setup": "workspace_equals_source"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "workspace",
+   "id": "W006",
+   "note": "descendant of source",
+   "setup": "workspace_inside_source"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "workspace",
+   "id": "W007",
+   "note": "ancestor of source",
+   "setup": "source_inside_workspace"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "workspace",
+   "id": "W008",
+   "note": "lock entry is a symlink",
+   "setup": "lock_is_symlink"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "workspace",
+   "id": "W009",
+   "note": "lock entry is a directory",
+   "setup": "lock_is_directory"
+  },
+  {
+   "expected": {
+    "code": "BUSY",
+    "detail_code": "LOCK_HELD",
+    "exit": 3
+   },
+   "group": "workspace",
+   "id": "W010",
+   "note": "another process holds the lock",
+   "setup": "lock_held"
+  },
+  {
+   "expected": null,
+   "group": "workspace",
+   "id": "W011",
+   "note": "4095 entries including the lock: one more fits",
+   "setup": "workspace_4095_entries_with_lock"
+  },
+  {
+   "expected": {
+    "code": "INPUT_LIMIT",
+    "detail_code": "BOUND_EXCEEDED",
+    "exit": 2
+   },
+   "group": "workspace",
+   "id": "W012",
+   "note": "4096 entries including the lock",
+   "setup": "workspace_4096_entries_with_lock"
+  },
+  {
+   "expected": {
+    "code": "INPUT_LIMIT",
+    "detail_code": "BOUND_EXCEEDED",
+    "exit": 2
+   },
+   "group": "workspace",
+   "id": "W013",
+   "note": "lock creation plus stage would exceed 4096",
+   "setup": "workspace_4095_entries_no_lock"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "workspace",
+   "id": "W014",
+   "note": "I-2: empty directory at the final bundle name, left untouched",
+   "setup": "existing_final_empty_dir"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "workspace",
+   "id": "W015",
+   "note": "I-2: symlink at the final bundle name, left untouched",
+   "setup": "existing_final_symlink"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "workspace",
+   "id": "W016",
+   "note": "I-2: regular file at the final bundle name",
+   "setup": "existing_final_file"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "workspace",
+   "id": "W017",
+   "note": "I-2: corrupt bundle at the final name, never repaired",
+   "setup": "existing_final_corrupt"
+  },
+  {
+   "expected": null,
+   "group": "workspace",
+   "id": "W018",
+   "note": "identical bundle present: EXISTING",
+   "setup": "existing_final_valid"
+  },
+  {
+   "expected": {
+    "code": "TARGET_EXISTS",
+    "detail_code": "NAME_OCCUPIED",
+    "exit": 3
+   },
+   "group": "workspace",
+   "id": "W019",
+   "note": "I-2: empty directory appears between the check and promotion",
+   "setup": "late_collision_empty_dir"
+  },
+  {
+   "expected": {
+    "code": "IO_ERROR",
+    "detail_code": "IO_FAILED",
+    "exit": 3
+   },
+   "group": "workspace",
+   "id": "W020",
+   "note": "I-5",
+   "setup": "renameat2_enosys"
+  },
+  {
+   "expected": {
+    "code": "IO_ERROR",
+    "detail_code": "IO_FAILED",
+    "exit": 3
+   },
+   "group": "workspace",
+   "id": "W021",
+   "note": "I-5",
+   "setup": "renameat2_einval"
+  },
+  {
+   "expected": {
+    "code": "IO_ERROR",
+    "detail_code": "IO_FAILED",
+    "exit": 3
+   },
+   "group": "workspace",
+   "id": "W022",
+   "note": "I-5",
+   "setup": "renameat2_exdev"
+  },
+  {
+   "expected": {
+    "code": "IO_ERROR",
+    "detail_code": "IO_FAILED",
+    "exit": 3
+   },
+   "group": "workspace",
+   "id": "W023",
+   "note": "I-5",
+   "setup": "renameat2_eopnotsupp"
+  },
+  {
+   "expected": {
+    "code": "TARGET_EXISTS",
+    "detail_code": "NAME_OCCUPIED",
+    "exit": 3
+   },
+   "group": "workspace",
+   "id": "W024",
+   "note": "I-5",
+   "setup": "renameat2_eexist"
+  },
+  {
+   "expected": {
+    "code": "TARGET_EXISTS",
+    "detail_code": "NAME_OCCUPIED",
+    "exit": 3
+   },
+   "group": "workspace",
+   "id": "W025",
+   "note": "I-5",
+   "setup": "renameat2_enotempty"
+  },
+  {
+   "expected": {
+    "code": "IO_ERROR",
+    "detail_code": "IO_FAILED",
+    "exit": 3
+   },
+   "group": "workspace",
+   "id": "W026",
+   "note": "I-5",
+   "setup": "renameat2_missing_symbol"
+  },
+  {
+   "expected": {
+    "code": "IO_ERROR",
+    "detail_code": "IO_FAILED",
+    "exit": 3
+   },
+   "group": "workspace",
+   "id": "W027",
+   "note": "no publication",
+   "setup": "fsync_failure_before_promotion"
+  },
+  {
+   "expected": {
+    "code": "IO_ERROR",
+    "detail_code": "IO_FAILED",
+    "exit": 3
+   },
+   "group": "workspace",
+   "id": "W028",
+   "note": "complete final object kept",
+   "setup": "fsync_failure_after_promotion"
+  },
+  {
+   "expected": {
+    "code": "SNAPSHOT_CHANGED",
+    "detail_code": "DRIFT",
+    "exit": 3
+   },
+   "group": "workspace",
+   "id": "W029",
+   "note": "content change before promotion",
+   "setup": "source_mutated_during_archive"
+  },
+  {
+   "expected": {
+    "code": "SNAPSHOT_CHANGED",
+    "detail_code": "DRIFT",
+    "exit": 3
+   },
+   "group": "workspace",
+   "id": "W030",
+   "note": "listing change before promotion",
+   "setup": "source_file_added_during_archive"
+  },
+  {
+   "expected": {
+    "code": "SNAPSHOT_CHANGED",
+    "detail_code": "DRIFT",
+    "exit": 3
+   },
+   "group": "workspace",
+   "id": "W031",
+   "note": "content change during plan",
+   "setup": "source_mutated_during_plan"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B001",
+   "note": "",
+   "setup": "flipped_payload_byte"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B002",
+   "note": "",
+   "setup": "truncated_payload"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B003",
+   "note": "",
+   "setup": "missing_payload"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B004",
+   "note": "",
+   "setup": "extra_payload"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B005",
+   "note": "",
+   "setup": "renamed_payload"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B006",
+   "note": "",
+   "setup": "edited_index"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B007",
+   "note": "",
+   "setup": "edited_manifest"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B008",
+   "note": "two manifest digests exchanged",
+   "setup": "digest_swap"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B009",
+   "note": "",
+   "setup": "edited_tagmanifest"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B010",
+   "note": "recomputed hashes, path not data/<id>.json",
+   "setup": "index_path_mismatch"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B011",
+   "note": "recomputed hashes",
+   "setup": "index_size_mismatch"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B012",
+   "note": "recomputed hashes",
+   "setup": "index_order_mismatch"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B013",
+   "note": "recomputed hashes",
+   "setup": "index_unknown_field"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B014",
+   "note": "recomputed hashes, pretty-printed",
+   "setup": "index_noncanonical"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B015",
+   "note": "",
+   "setup": "expected_id_mismatch"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B016",
+   "note": "",
+   "setup": "directory_renamed_other_id"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "bundle",
+   "id": "B017",
+   "note": "stage names are not accepted",
+   "setup": "directory_renamed_stage"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B018",
+   "note": "",
+   "setup": "extra_top_level_file"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B019",
+   "note": "",
+   "setup": "payload_symlink"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B020",
+   "note": "two archived threads linked, hashes recomputed",
+   "setup": "recomputed_cross_thread_edge"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B021",
+   "note": "lifecycle defect, hashes recomputed",
+   "setup": "recomputed_invalid_lifecycle"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B022",
+   "note": "mandatory parent removed, hashes recomputed",
+   "setup": "recomputed_missing_parent"
+  },
+  {
+   "expected": null,
+   "group": "bundle",
+   "id": "B023",
+   "note": "A16 coordinated rewrite accepted without a trusted pin (limitation)",
+   "setup": "recomputed_rewrite_no_pin"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B024",
+   "note": "A16 same rewrite with the original pin",
+   "setup": "recomputed_rewrite_with_pin"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B025",
+   "note": "data directory without files, hashes recomputed",
+   "setup": "empty_bundle"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "bundle",
+   "id": "B026",
+   "note": "pin syntax",
+   "setup": "expected_id_uppercase"
+  },
+  {
+   "expected": {
+    "code": "NOT_FOUND",
+    "detail_code": "SELECTOR_ABSENT",
+    "exit": 4
+   },
+   "group": "bundle",
+   "id": "B027",
+   "note": "",
+   "setup": "get_absent_message"
+  },
+  {
+   "expected": {
+    "code": "NOT_FOUND",
+    "detail_code": "SELECTOR_ABSENT",
+    "exit": 4
+   },
+   "group": "bundle",
+   "id": "B028",
+   "note": "",
+   "setup": "get_absent_thread"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B029",
+   "note": "corruption anywhere blocks retrieval",
+   "setup": "get_corrupt_bundle"
+  },
+  {
+   "expected": {
+    "code": "TARGET_EXISTS",
+    "detail_code": "NAME_OCCUPIED",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B030",
+   "note": "",
+   "setup": "restore_existing_target_dir"
+  },
+  {
+   "expected": {
+    "code": "TARGET_EXISTS",
+    "detail_code": "NAME_OCCUPIED",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B031",
+   "note": "stricter no-clobber",
+   "setup": "restore_existing_empty_target"
+  },
+  {
+   "expected": {
+    "code": "TARGET_EXISTS",
+    "detail_code": "NAME_OCCUPIED",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B032",
+   "note": "",
+   "setup": "restore_existing_target_symlink"
+  },
+  {
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B033",
+   "note": "verification precedes the target check",
+   "setup": "restore_corrupt_bundle_existing_target"
+  },
+  {
+   "expected": {
+    "code": "TARGET_EXISTS",
+    "detail_code": "NAME_OCCUPIED",
+    "exit": 3
+   },
+   "group": "bundle",
+   "id": "B034",
+   "note": "empty directory appears before promotion, left untouched",
+   "setup": "restore_late_collision"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "bundle",
+   "id": "B035",
+   "note": "",
+   "setup": "restore_target_uppercase"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "bundle",
+   "id": "B036",
+   "note": "bundle-x",
+   "setup": "restore_target_reserved_prefix"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "bundle",
+   "id": "B037",
+   "note": "",
+   "setup": "restore_target_49_chars"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "bundle",
+   "id": "B038",
+   "note": "outbound reference to an absent id",
+   "setup": "restored_subset_plan"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "bundle",
+   "id": "B039",
+   "note": "restore workspace inside the bundle",
+   "setup": "workspace_inside_bundle"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "cli",
+   "id": "L001",
+   "note": "",
+   "setup": "no_arguments"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "cli",
+   "id": "L002",
+   "note": "",
+   "setup": "unknown_command"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "cli",
+   "id": "L003",
+   "note": "",
+   "setup": "missing_option"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "cli",
+   "id": "L004",
+   "note": "",
+   "setup": "duplicate_option"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "cli",
+   "id": "L005",
+   "note": "",
+   "setup": "unknown_option"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "cli",
+   "id": "L006",
+   "note": "",
+   "setup": "option_without_value"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "cli",
+   "id": "L007",
+   "note": "",
+   "setup": "extra_positional"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "cli",
+   "id": "L008",
+   "note": "",
+   "setup": "get_two_selectors"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "cli",
+   "id": "L009",
+   "note": "",
+   "setup": "get_no_selector"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "cli",
+   "id": "L010",
+   "note": "",
+   "setup": "get_bad_message_id"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "cli",
+   "id": "L011",
+   "note": "",
+   "setup": "get_bad_thread_id"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "cli",
+   "id": "L012",
+   "note": "",
+   "setup": "expected_id_short"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "cli",
+   "id": "L013",
+   "note": "",
+   "setup": "empty_path_value"
+  },
+  {
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "group": "cli",
+   "id": "L014",
+   "note": "",
+   "setup": "schema_before_path"
+  },
+  {
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "group": "cli",
+   "id": "L015",
+   "note": "",
+   "setup": "path_before_lock"
+  },
+  {
+   "expected": {
+    "code": "BUSY",
+    "detail_code": "LOCK_HELD",
+    "exit": 3
+   },
+   "group": "cli",
+   "id": "L016",
+   "note": "",
+   "setup": "lock_before_source"
+  }
+ ],
+ "expected_null_means": "success; the success object is checked by the test",
+ "oracle": "errors",
+ "spec": "v1.1 sections 2, 4.1, 5, 6 with I-2..I-5"
+}

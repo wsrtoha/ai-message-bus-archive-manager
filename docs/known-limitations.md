@@ -1,0 +1,15 @@
+# Known limitations
+
+- The lab runs on Linux and POSIX only. It needs `O_NOFOLLOW`, directory file descriptors, `flock` and `renameat2` with `RENAME_NOREPLACE`. Windows, remote filesystems and filesystems without that rename flag are not supported. When the primitive is missing or refused, the lab fails closed with IO_ERROR and never falls back to a plain rename.
+- The trust model is cooperative. The workspace is assumed private to one user, and the source must not be changed while a command runs. Drift detection is best effort. The lab compares directory identity, listings and file bytes before it publishes, but a hostile process of the same user, an administrator or the operating system can still race it.
+- Nothing is signed. A bundle id is the digest of its own tag manifest. A coordinated rewrite with recomputed digests and a renamed directory is accepted unless the caller supplies a trusted expected id (demonstration D12). There is no tamper-proof storage and no claim of authenticity.
+- Immutability ends when a command returns. The lab never changes a published bundle or the source, but it cannot stop others from doing so later. Run `verify` again before you rely on a bundle.
+- Eligibility describes one exact snapshot. A later snapshot may reopen or reference an archived thread; the lab does not track that and keeps no history across runs.
+- Only explicit reference fields count. Free text is never searched for ids or links. A reference written only in prose is invisible to the classifier.
+- The lifecycle rules are the lab's own fictional rules. They are not the closure rules of any real system, and they do not enforce retention or delete anything.
+- A restored subset plans normally when it is self-contained. When it still references messages that are not in it, `plan` refuses it with INPUT_SCHEMA, because every reference in a source snapshot must resolve. This is deliberate.
+- `archive` and `restore` leave a persistent empty `.archive.lock` in the workspace. A crashed run leaves its `.stage-*` directory; the lab never removes unknown entries automatically. All direct workspace entries count toward the 4096 bound. Room for one more entry is needed only when a command creates one: a new bundle or a restore target. An archive that ends as EXISTING or NO_ELIGIBLE needs no room, except for the lock itself when it does not exist yet.
+- Memory use is bounded but not small. `get --thread` on a bundle at the 64 MiB limit can print about 87 MiB of base64, and the lab holds a whole verified bundle in memory.
+- Tests kill real processes at each write and promotion boundary. Durability after power loss depends on the filesystem and is not tested.
+- The CLI installs an audit hook that blocks socket and process creation through Python. It is an in-process guard, not an operating-system sandbox.
+- The owner check on the workspace and lock compares numeric user ids. A foreign-owned workspace can only be created with privileges, so that test runs only when the suite runs as root and is skipped in the unprivileged run.

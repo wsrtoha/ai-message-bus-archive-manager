@@ -1,0 +1,18 @@
+{
+ "text": "Confirmed: the pottery kiln rota, row 34, matches the second pass.",
+ "references": {
+  "evidence": [],
+  "recovery": [],
+  "continuation": [],
+  "dependencies": []
+ },
+ "status": "COMPLETED",
+ "in_reply_to": "M700212",
+ "type": "RESPONSE",
+ "recipient": "west",
+ "sender": "east",
+ "sequence": 7823,
+ "thread_id": "T400343",
+ "message_id": "M700741",
+ "schema_version": "1.0"
+}

@@ -1,0 +1,18 @@
+{
+ "schema_version": "1.0",
+ "message_id": "M700398",
+ "thread_id": "T400586",
+ "sequence": 6575,
+ "sender": "west",
+ "recipient": "east",
+ "type": "ACK",
+ "in_reply_to": "M700151",
+ "status": "RECEIVED",
+ "references": {
+  "evidence": [],
+  "recovery": [],
+  "continuation": [],
+  "dependencies": []
+ },
+ "text": "Received, thank you."
+}

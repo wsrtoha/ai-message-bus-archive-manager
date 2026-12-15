@@ -1,0 +1,18 @@
+{
+ "schema_version": "1.0",
+ "message_id": "M701112",
+ "thread_id": "T400910",
+ "sequence": 9315,
+ "sender": "north",
+ "recipient": "west",
+ "type": "RESPONSE",
+ "in_reply_to": "M701089",
+ "status": "COMPLETED",
+ "references": {
+  "evidence": [],
+  "recovery": [],
+  "continuation": [],
+  "dependencies": []
+ },
+ "text": "Confirmed: the ferry timetable, row 10, matches the second pass."
+}

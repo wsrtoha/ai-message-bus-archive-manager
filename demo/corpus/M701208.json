@@ -1,0 +1,18 @@
+{
+  "text": "Please confirm the seed catalog for row 2.",
+  "references": {
+    "evidence": [],
+    "recovery": [],
+    "continuation": [],
+    "dependencies": []
+  },
+  "status": null,
+  "in_reply_to": "M701105",
+  "type": "REQUEST",
+  "recipient": "east",
+  "sender": "south",
+  "sequence": 9617,
+  "thread_id": "T400491",
+  "message_id": "M701208",
+  "schema_version": "1.0"
+}

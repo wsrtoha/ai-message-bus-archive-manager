@@ -1,0 +1,243 @@
+{
+ "cases": [
+  {
+   "expected_exit": 2,
+   "finding": "F-10",
+   "id": "R201",
+   "note": "an unusable root is a controlled failure, never a clean verdict",
+   "setup": "root_nonexistent"
+  },
+  {
+   "expected_exit": 2,
+   "finding": "F-10",
+   "id": "R202",
+   "note": "a regular file is not a tree to scan",
+   "setup": "root_regular_file"
+  },
+  {
+   "expected_exit": 2,
+   "finding": "F-10",
+   "id": "R203",
+   "note": "the root itself must not be a symlink",
+   "setup": "root_is_symlink"
+  },
+  {
+   "expected_exit": 2,
+   "finding": "F-10",
+   "id": "R204",
+   "note": "no traceback; the message names no path",
+   "setup": "root_unreadable"
+  },
+  {
+   "expected_exit": 3,
+   "finding": "F-10",
+   "id": "R205",
+   "note": "enumeration failed somewhere, so the scan is incomplete",
+   "setup": "nested_dir_unreadable_with_hit"
+  },
+  {
+   "expected_exit": 3,
+   "finding": "F-10",
+   "id": "R206",
+   "note": "a file that cannot be read makes the scan incomplete",
+   "setup": "file_unreadable"
+  },
+  {
+   "expected_exit": 2,
+   "finding": "F-10",
+   "id": "R207",
+   "note": "a clean verdict over zero files is meaningless",
+   "setup": "root_empty"
+  },
+  {
+   "expected_exit": 3,
+   "finding": "F-10",
+   "id": "R208",
+   "note": "enumeration succeeded, the read did not",
+   "setup": "only_file_unreadable"
+  },
+  {
+   "expected_exit": 3,
+   "finding": "F-10",
+   "id": "R209",
+   "note": "a tracked path absent from disk is refused, never filtered away",
+   "setup": "git_tracked_path_missing"
+  },
+  {
+   "expected_exit": 0,
+   "finding": "F-10",
+   "id": "R210",
+   "note": "control: a complete scan with no finding",
+   "setup": "clean_tree"
+  },
+  {
+   "expected_exit": 1,
+   "finding": "F-10",
+   "id": "R211",
+   "note": "control: a complete scan with one finding",
+   "setup": "tree_with_one_hit"
+  },
+  {
+   "expected_exit": 1,
+   "finding": "F-10",
+   "id": "R212",
+   "note": "a symlink is not read, but its name is scanned",
+   "setup": "symlink_name_carries_private_term"
+  },
+  {
+   "expected_exit": 1,
+   "finding": "F-11",
+   "id": "R213",
+   "note": "ambiguous dotted quad: reported, never parsed, no traceback",
+   "rules": [
+    "P-3"
+   ],
+   "setup": "text_arabic_indic_quad"
+  },
+  {
+   "expected_exit": 1,
+   "finding": "F-11",
+   "id": "R214",
+   "note": "same for mixed ASCII and non-ASCII digits",
+   "rules": [
+    "P-3"
+   ],
+   "setup": "text_mixed_digit_quad"
+  },
+  {
+   "expected_exit": 0,
+   "finding": "F-11",
+   "id": "R215",
+   "note": "control: documentation range stays silent",
+   "rules": [],
+   "setup": "text_documentation_range"
+  },
+  {
+   "expected_exit": 0,
+   "finding": "F-11",
+   "id": "R216",
+   "note": "control: not an address",
+   "rules": [],
+   "setup": "text_out_of_range"
+  },
+  {
+   "expected_exit": 1,
+   "finding": "F-11",
+   "id": "R217",
+   "note": "the v0.1.2 case still holds",
+   "rules": [
+    "P-3"
+   ],
+   "setup": "text_leading_zero"
+  },
+  {
+   "expected_exit": 2,
+   "finding": "F-12",
+   "id": "R218",
+   "note": "an entry the matcher cannot match is refused, not counted as loaded",
+   "setup": "deny_numeric_only"
+  },
+  {
+   "expected_exit": 2,
+   "finding": "F-12",
+   "id": "R219",
+   "note": "same for an entry outside the supported grammar",
+   "setup": "deny_punctuation"
+  },
+  {
+   "expected_exit": 2,
+   "finding": "F-12",
+   "id": "R220",
+   "note": "phrases longer than three words are outside the grammar",
+   "setup": "deny_four_words"
+  },
+  {
+   "expected_exit": 1,
+   "finding": "F-12",
+   "id": "R221",
+   "note": "an accepted phrase matches whatever whitespace separates the words",
+   "setup": "deny_two_words_double_space"
+  },
+  {
+   "expected_exit": 1,
+   "finding": "F-12",
+   "id": "R222",
+   "note": "accepted single-word entry matches",
+   "setup": "deny_one_word_present"
+  },
+  {
+   "expected_exit": 1,
+   "finding": "F-12",
+   "id": "R223",
+   "note": "accepted three-word entry matches",
+   "setup": "deny_three_words_present"
+  },
+  {
+   "expected_exit": 2,
+   "finding": "F-12",
+   "id": "R224",
+   "note": "a pattern that cannot compile is a configuration failure, not a traceback",
+   "setup": "patterns_repetition_overflow"
+  },
+  {
+   "expected_exit": 2,
+   "finding": "F-12",
+   "id": "R225",
+   "note": "same for a syntactically invalid pattern",
+   "setup": "patterns_malformed"
+  },
+  {
+   "expected_exit": 2,
+   "finding": "F-12",
+   "id": "R226",
+   "note": "one unusable entry refuses the whole configuration",
+   "setup": "deny_mixed_usable_and_not"
+  },
+  {
+   "expected_exit": 1,
+   "finding": "F-13",
+   "id": "R227",
+   "note": "the finding is reported with a path digest; the term never appears",
+   "setup": "private_term_in_filename"
+  },
+  {
+   "expected_exit": 1,
+   "finding": "F-13",
+   "id": "R228",
+   "note": "the matched text never appears; a public path may",
+   "setup": "private_term_in_content"
+  },
+  {
+   "expected_exit": 1,
+   "finding": "F-13",
+   "id": "R229",
+   "note": "same contract for the pattern rule",
+   "setup": "private_pattern_in_filename"
+  },
+  {
+   "expected_exit": 1,
+   "finding": "F-13",
+   "id": "R230",
+   "note": "a private path is digested wherever it is printed",
+   "setup": "private_term_in_path_and_content"
+  },
+  {
+   "expected_exit": 2,
+   "finding": "F-13",
+   "id": "R231",
+   "note": "a reviewed entry can never carry the private rules",
+   "setup": "reviewed_entry_with_private_rule"
+  }
+ ],
+ "diagnostic_contract": "No output of any command may contain a configured private term, a configured pattern, or a path that matches one.",
+ "exit_codes": {
+  "0": "complete scan, nothing new",
+  "1": "findings",
+  "2": "configuration or root refused",
+  "3": "scan incomplete"
+ },
+ "note": "Appended after v0.1.2; earlier oracle files unchanged. Frozen before any v0.1.3 code change.",
+ "oracle": "regressions",
+ "source": "independent re-review of v0.1.2 (F-10..F-13)",
+ "version": "0.1.3"
+}

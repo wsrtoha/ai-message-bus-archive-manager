@@ -1,0 +1,1 @@
+{"text": "Please confirm the weather station for row 26.", "references": {"evidence": [], "recovery": [], "continuation": [], "dependencies": []}, "status": null, "in_reply_to": null, "type": "REQUEST", "recipient": "east", "sender": "south", "sequence": 5325, "thread_id": "T400848", "message_id": "M700097", "schema_version": "1.0"}

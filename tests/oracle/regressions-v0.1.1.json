@@ -1,0 +1,417 @@
+{
+ "cases": [
+  {
+   "command": "plan",
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "finding": "F-01",
+   "id": "R001",
+   "note": "unhashable JSON value in an enum field; no traceback, empty stderr, no output written",
+   "setup": "sender_list"
+  },
+  {
+   "command": "archive",
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "finding": "F-01",
+   "id": "R002",
+   "note": "unhashable JSON value in an enum field; no traceback, empty stderr, no output written",
+   "setup": "sender_list"
+  },
+  {
+   "command": "plan",
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "finding": "F-01",
+   "id": "R003",
+   "note": "unhashable JSON value in an enum field; no traceback, empty stderr, no output written",
+   "setup": "sender_dict"
+  },
+  {
+   "command": "archive",
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "finding": "F-01",
+   "id": "R004",
+   "note": "unhashable JSON value in an enum field; no traceback, empty stderr, no output written",
+   "setup": "sender_dict"
+  },
+  {
+   "command": "plan",
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "finding": "F-01",
+   "id": "R005",
+   "note": "unhashable JSON value in an enum field; no traceback, empty stderr, no output written",
+   "setup": "recipient_list"
+  },
+  {
+   "command": "archive",
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "finding": "F-01",
+   "id": "R006",
+   "note": "unhashable JSON value in an enum field; no traceback, empty stderr, no output written",
+   "setup": "recipient_list"
+  },
+  {
+   "command": "plan",
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "finding": "F-01",
+   "id": "R007",
+   "note": "unhashable JSON value in an enum field; no traceback, empty stderr, no output written",
+   "setup": "recipient_dict"
+  },
+  {
+   "command": "archive",
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "finding": "F-01",
+   "id": "R008",
+   "note": "unhashable JSON value in an enum field; no traceback, empty stderr, no output written",
+   "setup": "recipient_dict"
+  },
+  {
+   "command": "verify",
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "finding": "F-01",
+   "id": "R009",
+   "note": "recomputed-hash bundle whose payload has sender []",
+   "setup": "bundle_recomputed_sender_list"
+  },
+  {
+   "command": "get",
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "finding": "F-01",
+   "id": "R010",
+   "note": "recomputed-hash bundle whose payload has sender []",
+   "setup": "bundle_recomputed_sender_list"
+  },
+  {
+   "command": "restore",
+   "expected": {
+    "code": "BUNDLE_INTEGRITY",
+    "detail_code": "INVALID_BUNDLE",
+    "exit": 3
+   },
+   "finding": "F-01",
+   "id": "R011",
+   "note": "recomputed-hash bundle whose payload has sender []",
+   "setup": "bundle_recomputed_sender_list"
+  },
+  {
+   "command": "plan",
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "finding": "F-01",
+   "id": "R012",
+   "note": "malformed compound value; first fault in field order wins",
+   "setup": "type_list"
+  },
+  {
+   "command": "plan",
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "finding": "F-01",
+   "id": "R013",
+   "note": "malformed compound value; first fault in field order wins",
+   "setup": "status_dict_on_response"
+  },
+  {
+   "command": "plan",
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "finding": "F-01",
+   "id": "R014",
+   "note": "malformed compound value; first fault in field order wins",
+   "setup": "schema_version_list"
+  },
+  {
+   "command": "plan",
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "finding": "F-01",
+   "id": "R015",
+   "note": "malformed compound value; first fault in field order wins",
+   "setup": "sender_list_and_text_4097"
+  },
+  {
+   "command": "archive",
+   "expected": {
+    "code": "IO_ERROR",
+    "detail_code": "IO_FAILED",
+    "exit": 3
+   },
+   "finding": "F-02",
+   "id": "R016",
+   "note": "opening the new stage fails; only the lock remains",
+   "setup": "stage_open_eio"
+  },
+  {
+   "command": "restore",
+   "expected": {
+    "code": "IO_ERROR",
+    "detail_code": "IO_FAILED",
+    "exit": 3
+   },
+   "finding": "F-02",
+   "id": "R017",
+   "note": "opening the new stage fails; only the lock remains",
+   "setup": "stage_open_eio"
+  },
+  {
+   "command": "archive",
+   "expected": null,
+   "finding": "F-02",
+   "id": "R018",
+   "note": "modes 0700 directories and 0600 files regardless of umask",
+   "result": "CREATED",
+   "setup": "umask_0777_existing_lock"
+  },
+  {
+   "command": "restore",
+   "expected": null,
+   "finding": "F-02",
+   "id": "R019",
+   "note": "modes 0700 directories and 0600 files regardless of umask",
+   "result": "RESTORED",
+   "setup": "umask_0777"
+  },
+  {
+   "command": "archive",
+   "expected": null,
+   "finding": "F-05",
+   "id": "R020",
+   "note": "no new entry needed; count unchanged",
+   "result": "NO_ELIGIBLE",
+   "setup": "empty_source_4096_with_lock"
+  },
+  {
+   "command": "archive",
+   "expected": {
+    "code": "INPUT_LIMIT",
+    "detail_code": "BOUND_EXCEEDED",
+    "exit": 2
+   },
+   "finding": "F-05",
+   "id": "R021",
+   "note": "creating the lock alone would exceed the bound; no lock created",
+   "setup": "empty_source_4096_no_lock"
+  },
+  {
+   "command": "archive",
+   "expected": null,
+   "finding": "F-05",
+   "id": "R022",
+   "note": "lock creation reaches exactly 4096",
+   "result": "NO_ELIGIBLE",
+   "setup": "empty_source_4095_no_lock"
+  },
+  {
+   "command": "archive",
+   "expected": null,
+   "finding": "F-05",
+   "id": "R023",
+   "note": "no new entry needed",
+   "result": "EXISTING",
+   "setup": "existing_bundle_4096_with_lock"
+  },
+  {
+   "command": "archive",
+   "expected": null,
+   "finding": "F-05",
+   "id": "R024",
+   "note": "lock creation reaches exactly 4096",
+   "result": "EXISTING",
+   "setup": "existing_bundle_4095_no_lock"
+  },
+  {
+   "command": "archive",
+   "expected": null,
+   "finding": "F-05",
+   "id": "R025",
+   "note": "one new entry reaches exactly 4096",
+   "result": "CREATED",
+   "setup": "new_bundle_4095_with_lock"
+  },
+  {
+   "command": "archive",
+   "expected": {
+    "code": "INPUT_LIMIT",
+    "detail_code": "BOUND_EXCEEDED",
+    "exit": 2
+   },
+   "finding": "F-05",
+   "id": "R026",
+   "note": "one new entry would exceed; no stage created",
+   "setup": "new_bundle_4096_with_lock"
+  },
+  {
+   "command": "restore",
+   "expected": null,
+   "finding": "F-05",
+   "id": "R027",
+   "note": "one new entry reaches exactly 4096",
+   "result": "RESTORED",
+   "setup": "restore_4095_with_lock"
+  },
+  {
+   "command": "restore",
+   "expected": {
+    "code": "INPUT_LIMIT",
+    "detail_code": "BOUND_EXCEEDED",
+    "exit": 2
+   },
+   "finding": "F-05",
+   "id": "R028",
+   "note": "one new entry would exceed; no stage created",
+   "setup": "restore_4096_with_lock"
+  },
+  {
+   "command": "archive",
+   "expected": {
+    "code": "INPUT_SCHEMA",
+    "detail_code": "INVALID_INPUT",
+    "exit": 2
+   },
+   "finding": "F-05",
+   "id": "R029",
+   "note": "bound not exceeded: the source error wins",
+   "setup": "malformed_source_4096_with_lock"
+  },
+  {
+   "command": "archive",
+   "expected": {
+    "code": "INPUT_LIMIT",
+    "detail_code": "BOUND_EXCEEDED",
+    "exit": 2
+   },
+   "finding": "F-05",
+   "id": "R030",
+   "note": "bound already exceeded under the lock: before the source",
+   "setup": "malformed_source_4097_with_lock"
+  },
+  {
+   "command": "archive",
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "finding": "F-06",
+   "id": "R031",
+   "note": "sentinel bytes preserved, nothing created",
+   "setup": "lock_nonempty"
+  },
+  {
+   "command": "archive",
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "finding": "F-06",
+   "id": "R032",
+   "note": "special mode bit",
+   "setup": "lock_setuid_mode"
+  },
+  {
+   "command": "archive",
+   "expected": {
+    "code": "INPUT_PATH",
+    "detail_code": "UNSAFE_PATH",
+    "exit": 2
+   },
+   "finding": "F-06",
+   "id": "R033",
+   "note": "hard-linked lock",
+   "setup": "lock_two_links"
+  },
+  {
+   "command": "archive",
+   "expected": null,
+   "finding": "F-06",
+   "id": "R034",
+   "note": "valid persistent empty lock",
+   "result": "CREATED",
+   "setup": "lock_empty_regular"
+  },
+  {
+   "command": "plan",
+   "expected": null,
+   "finding": "E-01",
+   "id": "R035",
+   "note": "a restored subset without absent references plans normally",
+   "setup": "self_contained_restored_subset"
+  },
+  {
+   "command": "privacy_scan",
+   "expected_findings": [
+    "P-2"
+   ],
+   "finding": "F-03",
+   "id": "R036",
+   "note": "no whole-file exemption: a synthetic address at the scanner's own path is reported",
+   "setup": "scanner_own_path_probe"
+  },
+  {
+   "command": "privacy_scan",
+   "expected_findings": [
+    "P-2"
+   ],
+   "finding": "F-03",
+   "id": "R037",
+   "note": "file names are scanned too",
+   "setup": "scanner_filename_probe"
+  }
+ ],
+ "note": "Appended after v0.1.0; the original oracle files are unchanged. Frozen before any v0.1.1 code change.",
+ "oracle": "regressions",
+ "source": "independent QA of v0.1.0 (findings F-01..F-06, E-01)",
+ "version": "0.1.1"
+}

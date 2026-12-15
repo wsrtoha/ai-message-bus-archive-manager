@@ -1,0 +1,1 @@
+{"text": "Please confirm the lighthouse log for row 23.", "references": {"evidence": [], "recovery": [], "continuation": [], "dependencies": ["M700086"]}, "status": null, "in_reply_to": null, "type": "REQUEST", "recipient": "south", "sender": "east", "sequence": 5509, "thread_id": "T400344", "message_id": "M700137", "schema_version": "1.0"}

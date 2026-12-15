@@ -1,0 +1,7 @@
+stateDiagram-v2
+    [*] --> OPEN
+    OPEN --> OPEN: REQUEST, RESPONSE, ACK, NOTE with valid parent and participants
+    OPEN --> CLOSED: valid CLOSE (every REQUEST has one complete cycle, parent is the latest ACK)
+    CLOSED --> OPEN: valid REOPEN (parent is the recorded CLOSE)
+    CLOSED --> CLOSED: any other event is a sticky INVALID_LIFECYCLE
+    CLOSED --> [*]: eligible only if the last event is this valid CLOSE and no reason applies
